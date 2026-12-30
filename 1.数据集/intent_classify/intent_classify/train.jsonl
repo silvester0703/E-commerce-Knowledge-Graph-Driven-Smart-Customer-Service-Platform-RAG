@@ -1,0 +1,1920 @@
+{"text": "纠结新款和黑色款 选下", "intent": "presale.compare", "human_requested": false}
+{"text": "催一下 iPhone 12从半个月前就在路上了 一直没消息", "intent": "logistics.track", "human_requested": false}
+{"text": "我拍错型号了 能换索芙特Y01复古红的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "送上大学的弟弟买什么手机好 直接给我转人工别废话", "intent": "presale.recommend", "human_requested": true}
+{"text": "华为Mate40 Pro的退宽到帐要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "这个空气炸锅现在有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "新款对比老款 哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "快递放驿站三天了 也没通知 太气人了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "Pro版跟标准版买哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "小米12S Ultra屏幕有划痕 全新未拆能换吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "预算1万以内 想买个笔记本 有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "你们客服是机器人吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "香奈儿5号淡香水的分类具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "真是的 我上周买的Redmi 10X 物流还有动静吗", "intent": "logistics.track", "human_requested": false}
+{"text": "纠结白色款和老款 帮我选下哈", "intent": "presale.compare", "human_requested": false}
+{"text": "300以内预算 买蓝牙音箱有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "换货的MateBook13什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "拜托 把台灯换成256G的吧", "intent": "order.modify", "human_requested": false}
+{"text": "物流信息三天没更新了 买的是TCL 85Q6", "intent": "logistics.track", "human_requested": false}
+{"text": "？", "intent": "out_of_scope", "human_requested": false}
+{"text": "拯救者Y9000P收到就是坏的 我要退货退款", "intent": "aftersale.apply", "human_requested": false}
+{"text": "可以开电子发票吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "Pro版跟无线版哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "加湿器我不要了 取消了吧", "intent": "order.cancel", "human_requested": false}
+{"text": "烦死了 讲个笑话呗", "intent": "out_of_scope", "human_requested": false}
+{"text": "搞什么 Redmi 10X怎么还在待揽收 是不是没发 叫你们客服出来", "intent": "logistics.track", "human_requested": true}
+{"text": "我上周买的iPhone 12 物流还有动静吗", "intent": "logistics.track", "human_requested": false}
+{"text": "退款到账了吗啊", "intent": "aftersale.track", "human_requested": false}
+{"text": "把保温杯换成白色的呀", "intent": "order.modify", "human_requested": false}
+{"text": "有什么沙发垫推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "谢谢", "intent": "out_of_scope", "human_requested": false}
+{"text": "老人用用的手机推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "发货了吗 帮忙看下哦", "intent": "logistics.track", "human_requested": false}
+{"text": "催一下 小米电视E65X那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "在吗在吗 Redmi 10X重复下单了 退一个 直接给我转人工别废话", "intent": "order.cancel", "human_requested": true}
+{"text": "麻烦帮我修改收货地址", "intent": "order.modify", "human_requested": false}
+{"text": "Redmi 10X这件质量问题 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "搞什么 华为智慧屏V55i-J跟TCL 85Q6差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "拯救者Y9000P前天就说派送了 现在还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "珂曼M01醉蔷薇的色号我不喜欢 换成另一个色号", "intent": "order.modify", "human_requested": false}
+{"text": "退款的小米电视E65X审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "怎么开发票哈", "intent": "out_of_scope", "human_requested": false}
+{"text": "华为Mate40 Pro还没发货 直接取消", "intent": "order.cancel", "human_requested": false}
+{"text": "vivo S20和小米12S Ultra的屏幕哪个大", "intent": "presale.compare", "human_requested": false}
+{"text": "在吗在吗 REDMI Turbo4 Pro卖多少", "intent": "presale.attr", "human_requested": false}
+{"text": "优惠券怎么用", "intent": "out_of_scope", "human_requested": false}
+{"text": "快递员态度太差了 我下楼取件他还嫌慢", "intent": "logistics.complaint", "human_requested": false}
+{"text": "正品吗", "intent": "presale.attr", "human_requested": false}
+{"text": "这个手机现在有货吗哈", "intent": "presale.stock", "human_requested": false}
+{"text": "买蓝牙耳机有什么推荐的", "intent": "presale.recommend", "human_requested": false}
+{"text": "我要取笑订单", "intent": "order.cancel", "human_requested": false}
+{"text": "有没有300以内的香水", "intent": "presale.recommend", "human_requested": false}
+{"text": "我的HAWEIAI Book被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我的鼠标订单怎么样了", "intent": "order.query", "human_requested": false}
+{"text": "求推荐空气炸锅 性价比高的呢 别跟我说别的了转人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "金沙河挂面价格是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "什么破系统 索芙特Z02少女红什么时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "运动鞋防水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "帮我取消这个订单呗", "intent": "order.cancel", "human_requested": false}
+{"text": "香奈儿粉邂逅还是香奈儿5号淡香水 纠结好几天了", "intent": "presale.compare", "human_requested": false}
+{"text": "退款的索芙特Y01复古红审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "索芙特Z03女王红的色号我不喜欢 换成另一个色号", "intent": "order.modify", "human_requested": false}
+{"text": "这个手机壳黑色的还有吗呢", "intent": "presale.stock", "human_requested": false}
+{"text": "服了 我的珂曼M03赤茶被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "拯救者Y9000P的硬盘具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "TCL 65Q10屏幕有划痕 全新未拆能换吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我下的单处理怎么样了 直接转人工吧", "intent": "order.query", "human_requested": true}
+{"text": "H&U&W轻薄本的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "讲个笑话呗呀", "intent": "out_of_scope", "human_requested": false}
+{"text": "服了 快递员把拯救者Y9000P扔门口就走了 电话都不打 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "在吗在吗 查一下华为智慧屏V65i到哪了 急用", "intent": "logistics.track", "human_requested": false}
+{"text": "投诉 物流两天了还没到呗", "intent": "logistics.complaint", "human_requested": false}
+{"text": "你多大了", "intent": "out_of_scope", "human_requested": false}
+{"text": "我的退货退款处理到哪了呀", "intent": "aftersale.track", "human_requested": false}
+{"text": "Redmi 10X重复下单了 退一个", "intent": "order.cancel", "human_requested": false}
+{"text": "我要投诉快递！！", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我的蓝牙耳机发了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "小米12S Ultra的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "快递丢了怎么办 我要投诉哈", "intent": "logistics.complaint", "human_requested": false}
+{"text": "索芙特Z02少女红断货多久了 还补不补", "intent": "presale.stock", "human_requested": false}
+{"text": "hi", "intent": "out_of_scope", "human_requested": false}
+{"text": "这个索芙特Z02少女红的订单帮我撤了 转接真人", "intent": "order.cancel", "human_requested": true}
+{"text": "我上周买的OPPO Find X8订单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "索芙特Z03女王红比索芙特Z02少女红贵在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "这两个小米12S Ultra和Redmi 10X哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "测试一下", "intent": "out_of_scope", "human_requested": false}
+{"text": "尺码拍错了 换42码 转人工", "intent": "order.modify", "human_requested": true}
+{"text": "我要投诉派件员 态度太差了呀 给我转人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "有人吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "加湿器买了两天了怎么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "服了 快递员把OPPO Find X8扔门口就走了 电话都不打 我要投诉 直接给我转人工别废话", "intent": "logistics.complaint", "human_requested": true}
+{"text": "HAWEIAI Book预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "在吗在吗 金沙河挂面预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "售后一直显示买家已发货 商家没确认", "intent": "aftersale.track", "human_requested": false}
+{"text": "嗯嗯好的", "intent": "out_of_scope", "human_requested": false}
+{"text": "帮我查下订单呀", "intent": "order.query", "human_requested": false}
+{"text": "拯救者Y9000P跟HAWEIAI Book差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "拯救者Y9000P显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "有没有1万以内的电视", "intent": "presale.recommend", "human_requested": false}
+{"text": "香奈儿5号淡香水多小钱", "intent": "presale.attr", "human_requested": false}
+{"text": "真是的 换货的Redmi 10X什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "都五天了怎么还没发货吧", "intent": "logistics.track", "human_requested": false}
+{"text": "查下我的售后进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "拜托 这个坏了 换一个", "intent": "aftersale.apply", "human_requested": false}
+{"text": "TCL 65Q10这件不想买了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我的退货退款处理到哪了嘛", "intent": "aftersale.track", "human_requested": false}
+{"text": "香奈儿5号淡香水和香奈儿粉邂逅哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "这个坏了 换一个呢", "intent": "aftersale.apply", "human_requested": false}
+{"text": "iPhone 12断货多久了 还补不补", "intent": "presale.stock", "human_requested": false}
+{"text": "华为Mate40 Pro的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "怎么还没发货嘛", "intent": "logistics.track", "human_requested": false}
+{"text": "求推荐台灯 性价比高的...", "intent": "presale.recommend", "human_requested": false}
+{"text": "什么时候能补货 到了说一声啊", "intent": "presale.stock", "human_requested": false}
+{"text": "TCL 85Q6和华为智慧屏V55i-J哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "还有现货吗 帮我留一件...", "intent": "presale.stock", "human_requested": false}
+{"text": "华为智慧屏V55i-J跟TCL 75Q10差在哪 给我转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "小米12S Ultra外壳翘起来了 质量问题要退", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我想把空气炸锅换个中杯的", "intent": "order.modify", "human_requested": false}
+{"text": "这个有什么颜色...", "intent": "presale.attr", "human_requested": false}
+{"text": "快第不打电话不敲门 直接放门口了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "TCL 75Q10那个快递到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "珂曼M01醉蔷薇比珂曼M03赤茶贵在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "索芙特Y01复古红显示无货 还能买吗", "intent": "presale.stock", "human_requested": false}
+{"text": "Redmi 10X怎么还在待揽收 是不是没发", "intent": "logistics.track", "human_requested": false}
+{"text": "TCL 75Q10那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "这个保温杯是官方正品吗嘛", "intent": "presale.attr", "human_requested": false}
+{"text": "这个白色的什么时候有货", "intent": "presale.stock", "human_requested": false}
+{"text": "退款进度帮我查下吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "查一下我这个月的订单 有几个", "intent": "order.query", "human_requested": false}
+{"text": "Redmi 10X的订单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "有什么便宜的手机 学生党", "intent": "presale.recommend", "human_requested": false}
+{"text": "华为智慧屏V55i-J的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "彩妆哪款性价比高", "intent": "presale.recommend", "human_requested": false}
+{"text": "这个大号的什么时候有货", "intent": "presale.stock", "human_requested": false}
+{"text": "退货的蓝牙耳机退款进度查下呀", "intent": "aftersale.track", "human_requested": false}
+{"text": "TCL 75Q10显示签收了 但我没收到", "intent": "logistics.track", "human_requested": false}
+{"text": "这个充电器黑色的还有吗", "intent": "presale.stock", "human_requested": false}
+{"text": "MateBook13外包装全是水 泡坏了 要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "换货的iPhone 12什么时候寄出来 转人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "我买的索芙特Z03女王红怎么还没到 都两天了 转接真人", "intent": "logistics.track", "human_requested": true}
+{"text": "售后处理得怎么样了呢", "intent": "aftersale.track", "human_requested": false}
+{"text": "帮我改下收货地址呀 我要人工", "intent": "order.modify", "human_requested": true}
+{"text": "我的包裹现在到哪了吧 给我转人工", "intent": "logistics.track", "human_requested": true}
+{"text": "在吗在吗 纠结HAWEIAI Book和拯救者Y9000P 帮我选", "intent": "presale.compare", "human_requested": false}
+{"text": "REDMI Turbo4 Pro不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "帮我推荐个适合出差的保温杯", "intent": "presale.recommend", "human_requested": false}
+{"text": "索芙特Z03女王红退回去了 钱什么时候到帐", "intent": "aftersale.track", "human_requested": false}
+{"text": "帮我推荐个蓝牙音箱", "intent": "presale.recommend", "human_requested": false}
+{"text": "珂曼M03赤茶仓库有货吗 急用", "intent": "presale.stock", "human_requested": false}
+{"text": "拍错了 把vivo S20取消 人工客服", "intent": "order.cancel", "human_requested": true}
+{"text": "买重了 想退一个vivo S20", "intent": "aftersale.apply", "human_requested": false}
+{"text": "查下我的售后进度呢", "intent": "aftersale.track", "human_requested": false}
+{"text": "小米12S Ultra发货了吗 一直显示待发货", "intent": "logistics.track", "human_requested": false}
+{"text": "快递到驿站了 什么时候能送上门", "intent": "logistics.track", "human_requested": false}
+{"text": "延保服务怎么买", "intent": "out_of_scope", "human_requested": false}
+{"text": "颜色选错了 换个XL码的 给我转人工", "intent": "order.modify", "human_requested": true}
+{"text": "小米电视4A 70英寸下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "REDMI Turbo4 Pro那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "我想取消昨天买的台灯", "intent": "order.cancel", "human_requested": false}
+{"text": "气死我了 标准版和有线版参数差多少哦", "intent": "presale.compare", "human_requested": false}
+{"text": "物流轨迹两天没动 我要投诉嘛", "intent": "logistics.complaint", "human_requested": false}
+{"text": "快递丢了怎么办 我要投诉吧", "intent": "logistics.complaint", "human_requested": false}
+{"text": "换货的iPhone 16 Pro什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "H&U&W轻薄本的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "索芙特Z02少女红的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "书包和图片差太多了 我要退货 转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "金沙河挂面产地怎么样", "intent": "presale.attr", "human_requested": false}
+{"text": "帮我看看拯救者Y9000P这笔单子是不是已支付", "intent": "order.query", "human_requested": false}
+{"text": "我想把蓝牙耳机换个L码的 我要人工", "intent": "order.modify", "human_requested": true}
+{"text": "真是绝了 我要投诉你们快递员", "intent": "logistics.complaint", "human_requested": false}
+{"text": "帮我查下明天限行吗吧", "intent": "out_of_scope", "human_requested": false}
+{"text": "索芙特Y01复古红的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "索芙特Y01复古红的规格我想换 人工客服", "intent": "order.modify", "human_requested": true}
+{"text": "我的小米12S Ultra被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "无语 质量有问题 我要退货退款呢", "intent": "aftersale.apply", "human_requested": false}
+{"text": "纠结小米电视E65X和华为智慧屏V65i 帮我选 别机器人了 转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "十月稻田长粒香大米的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "这两款数据线推建哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "沙发垫防水等级是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "直接转人工", "intent": "out_of_scope", "human_requested": true}
+{"text": "标准版跟白色款哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "想换个彩妆 500以内的", "intent": "presale.recommend", "human_requested": false}
+{"text": "我的沙发垫发了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "这个不要了 取消退款吧", "intent": "order.cancel", "human_requested": false}
+{"text": "无语 我下错单了 取消一下", "intent": "order.cancel", "human_requested": false}
+{"text": "鼠标有问题 我要退货哈 别跟我说别的了转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "运动鞋保质期多久！！", "intent": "presale.attr", "human_requested": false}
+{"text": "我前几天买的耳机到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "退款进度帮我查下！！", "intent": "aftersale.track", "human_requested": false}
+{"text": "无语 华为智慧屏V65i跟TCL 75Q10差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "珂曼M01醉蔷薇那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "香奈儿粉邂逅和香奈儿5号淡香水买哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "有没有适合上课用的耳机", "intent": "presale.recommend", "human_requested": false}
+{"text": "这个台灯多重啊", "intent": "presale.attr", "human_requested": false}
+{"text": "我拍错型号了 能换TCL 85Q6的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "白色款跟新款哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "TCL 85Q6断货多久了 还补不补", "intent": "presale.stock", "human_requested": false}
+{"text": "搞什么 TCL 75Q10和华为智慧屏V55i-J哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "不想买了 十月稻田长粒香大米取消掉 转人工", "intent": "order.cancel", "human_requested": true}
+{"text": "纠结香奈儿粉邂逅和香奈儿5号淡香水 选", "intent": "presale.compare", "human_requested": false}
+{"text": "珂曼M03赤茶出库了没 等得有点急 顺便看下我另一个单子到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "什么破系统 日常通勤用的彩妆推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "有线版和新款哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "香奈儿粉邂逅有几个颜色可选", "intent": "presale.attr", "human_requested": false}
+{"text": "vivo S20还没发货 直接取消", "intent": "order.cancel", "human_requested": false}
+{"text": "退款到账了吗嘛", "intent": "aftersale.track", "human_requested": false}
+{"text": "防水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "还没发货吧 取消", "intent": "order.cancel", "human_requested": false}
+{"text": "催一下 订单列表里没有我买的拯救者Y9000P 别机器人了 转人工", "intent": "order.query", "human_requested": true}
+{"text": "我要投诉快递 慢得离谱吧", "intent": "logistics.complaint", "human_requested": false}
+{"text": "帮我查下订单哦", "intent": "order.query", "human_requested": false}
+{"text": "iPhone 12重复下单了 退一个", "intent": "order.cancel", "human_requested": false}
+{"text": "小米电视4A 70英寸的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "服了 索芙特Y01复古红还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone 12能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "我的包裹现在到哪了哦", "intent": "logistics.track", "human_requested": false}
+{"text": "收货人名字打错了 改一下", "intent": "order.modify", "human_requested": false}
+{"text": "帮我取消刚刚那个拯救者Y9000P的订单", "intent": "order.cancel", "human_requested": false}
+{"text": "快递员私自签收了 我根本没收到小米电视E65X", "intent": "logistics.complaint", "human_requested": false}
+{"text": "不要了 帮我退掉", "intent": "order.cancel", "human_requested": false}
+{"text": "退款的小米12S Ultra审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "我的包裹现在到哪了啊", "intent": "logistics.track", "human_requested": false}
+{"text": "烦死了 快递员放驿站都不打电话呢 直接转人工吧", "intent": "logistics.complaint", "human_requested": true}
+{"text": "小米电视E65X退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "帮我退一下这个耳机", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我真是服了 颜色选错了 换个42码的", "intent": "order.modify", "human_requested": false}
+{"text": "Redmi 10X价格是多少 人工客服", "intent": "presale.attr", "human_requested": true}
+{"text": "1万以内预算 买哪个电视合适", "intent": "presale.recommend", "human_requested": false}
+{"text": "iPhone 16 Pro这个机身内存能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "iPhone 12的像素是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "小米12S Ultra黑色的有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "会员积分多久过期", "intent": "out_of_scope", "human_requested": false}
+{"text": "金沙河挂面预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "TCL 85Q6的规格我想换一下 给我转人工", "intent": "order.modify", "human_requested": true}
+{"text": "拯救者Y9000P能不能换个收货电话 直接给我转人工别废话", "intent": "order.modify", "human_requested": true}
+{"text": "电饭煲买标准版还是无线版", "intent": "presale.compare", "human_requested": false}
+{"text": "这两款空气炸锅有什么区别", "intent": "presale.compare", "human_requested": false}
+{"text": "iPhone 12的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "加湿器和图片差太多了 我要退货哈", "intent": "aftersale.apply", "human_requested": false}
+{"text": "H&U&W轻薄本和拯救者Y9000P哪个好 给我转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "CAREMiLLE满两个8折怎么算", "intent": "out_of_scope", "human_requested": false}
+{"text": "买手机有什么推荐的！！", "intent": "presale.recommend", "human_requested": false}
+{"text": "真是绝了 这个沙发垫多重啊", "intent": "presale.attr", "human_requested": false}
+{"text": "算了 不要了 帮我取消订单啊 转人工", "intent": "order.cancel", "human_requested": true}
+{"text": "小米12S Ultra那个快递到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "好的谢谢", "intent": "out_of_scope", "human_requested": false}
+{"text": "地址填错了 帮我改一下", "intent": "order.modify", "human_requested": false}
+{"text": "退款什么时候能到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "我的订单到哪一步了呗", "intent": "order.query", "human_requested": false}
+{"text": "我的手机发货了没有", "intent": "order.query", "human_requested": false}
+{"text": "华为智慧屏V55i-J丢件了 快递公司一直不给说法", "intent": "logistics.complaint", "human_requested": false}
+{"text": "iPhone 12收到就是坏的 我要退货退宽", "intent": "aftersale.apply", "human_requested": false}
+{"text": "iPhone 12和iPhone 16 Pro续航差多少", "intent": "presale.compare", "human_requested": false}
+{"text": "iPhone 12显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "帮我取消刚刚那个vivo S20的定单", "intent": "order.cancel", "human_requested": false}
+{"text": "珂曼M01醉蔷薇不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "我上周买的拯救者Y9000P 物流还有动静吗", "intent": "logistics.track", "human_requested": false}
+{"text": "搞什么 拯救者Y9000P没库存了 到货通知怎么弄", "intent": "presale.stock", "human_requested": false}
+{"text": "帮我退一下这个鼠标", "intent": "aftersale.apply", "human_requested": false}
+{"text": "台灯有现货吗 别跟我说别的了转人工", "intent": "presale.stock", "human_requested": true}
+{"text": "无语 索芙特Z03女王红出库了没 等得有点急", "intent": "logistics.track", "human_requested": false}
+{"text": "这个耳机大号的还有吗", "intent": "presale.stock", "human_requested": false}
+{"text": "手机壳充电要多久", "intent": "presale.attr", "human_requested": false}
+{"text": "订单上的地址写错了 改到另一个区", "intent": "order.modify", "human_requested": false}
+{"text": "你是机器人吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "优惠券怎么用啊", "intent": "out_of_scope", "human_requested": false}
+{"text": "求推荐洗面奶 性价比高的 另外这种的一般什么价位", "intent": "presale.recommend", "human_requested": false}
+{"text": "换货的Redmi 10X什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "TCL 75Q10下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "急死了 我上周买的拯救者Y9000P 物流还有动静吗", "intent": "logistics.track", "human_requested": false}
+{"text": "拍错了 帮我把香奈儿5号淡香水取消", "intent": "order.cancel", "human_requested": false}
+{"text": "我买的索芙特Z03女王红怎么还没到 都上周了", "intent": "logistics.track", "human_requested": false}
+{"text": "索芙特Y01复古红断货多久了 还补不补 给我转人工", "intent": "presale.stock", "human_requested": true}
+{"text": "什么时候能补货 到了说一声", "intent": "presale.stock", "human_requested": false}
+{"text": "我退的运动鞋怎么样了 直接转人工吧", "intent": "aftersale.track", "human_requested": true}
+{"text": "物流轨迹两天没动 我要投诉呢 别跟我说别的了转人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "我的手机订单怎么样了", "intent": "order.query", "human_requested": false}
+{"text": "转人工服务", "intent": "out_of_scope", "human_requested": true}
+{"text": "纠结白色款和Pro版 选下", "intent": "presale.compare", "human_requested": false}
+{"text": "查下我的电饭煲物流到哪一步了", "intent": "logistics.track", "human_requested": false}
+{"text": "HAWEIAI Book发货了吗 一直显示待发货", "intent": "logistics.track", "human_requested": false}
+{"text": "神马时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "把数据线换成白色的", "intent": "order.modify", "human_requested": false}
+{"text": "帮我改下收货地址哦 我要人工", "intent": "order.modify", "human_requested": true}
+{"text": "投诉 物流一个星期了还没到 转人工谢谢", "intent": "logistics.complaint", "human_requested": true}
+{"text": "查下物流", "intent": "logistics.track", "human_requested": false}
+{"text": "物流公司把我的件搞丢了 投诉嘛", "intent": "logistics.complaint", "human_requested": false}
+{"text": "纠结老款和新款 帮我选下", "intent": "presale.compare", "human_requested": false}
+{"text": "收货低址改成公司", "intent": "order.modify", "human_requested": false}
+{"text": "MateBook13这个单子取消 我买贵了", "intent": "order.cancel", "human_requested": false}
+{"text": "我想取消昨天买的连衣裙嘛", "intent": "order.cancel", "human_requested": false}
+{"text": "急死了 MateBook13什么时候能送到 我这几天要出门", "intent": "logistics.track", "human_requested": false}
+{"text": "保温杯防水等级是多少 我要人工", "intent": "presale.attr", "human_requested": true}
+{"text": "叫客服", "intent": "out_of_scope", "human_requested": true}
+{"text": "iPhone 16 Pro这件其他 走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "拜托 数据线防水吗呢", "intent": "presale.attr", "human_requested": false}
+{"text": "怎么还没发货", "intent": "logistics.track", "human_requested": false}
+{"text": "小米电视E65X那个快递到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "把鼠标换成256G的", "intent": "order.modify", "human_requested": false}
+{"text": "在吗在吗 十月稻田长粒香大米能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "在吗在吗 查一下小米电视4A 70英寸到哪了 急用", "intent": "logistics.track", "human_requested": false}
+{"text": "查一下小米电视4A 70英寸到哪了 急用", "intent": "logistics.track", "human_requested": false}
+{"text": "催一下 十月稻田长粒香大米说昨天送 结果今天还没影 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "物流公司把我的件搞丢了 投诉呢", "intent": "logistics.complaint", "human_requested": false}
+{"text": "MateBook13这个定单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "我登录不上了怎么办", "intent": "out_of_scope", "human_requested": false}
+{"text": "在吗在吗 珂曼M03赤茶仓库有货吗 急用", "intent": "presale.stock", "human_requested": false}
+{"text": "TCL 75Q10这个定单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "1000以内有什么风扇推荐", "intent": "presale.recommend", "human_requested": false}
+{"text": "拯救者Y9000P和MateBook13买哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "送人 求推荐彩妆", "intent": "presale.recommend", "human_requested": false}
+{"text": "REDMI Turbo4 Pro这件不想买了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我下的单处理怎么样了呢", "intent": "order.query", "human_requested": false}
+{"text": "小米电视4A 70英寸的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "怎么选", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我对比下标准版和无线版哈", "intent": "presale.compare", "human_requested": false}
+{"text": "转人工吧", "intent": "out_of_scope", "human_requested": true}
+{"text": "物流公司把我的件搞丢了 投诉...", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我的快递到哪了呀", "intent": "logistics.track", "human_requested": false}
+{"text": "帮我看下物流 直接转人工吧", "intent": "logistics.track", "human_requested": true}
+{"text": "什么破系统 Redmi 10X的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "退货的充电器退款进度差下", "intent": "aftersale.track", "human_requested": false}
+{"text": "华为智慧屏V55i-J跟TCL 85Q6怎么选 都是同价位", "intent": "presale.compare", "human_requested": false}
+{"text": "金沙河挂面的分类是多少 给我转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "iPhone 16 Pro收到就是坏的 我要退货退款 顺便看下我另一个快递到哪了", "intent": "aftersale.apply", "human_requested": false}
+{"text": "TCL 85Q6显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "在么", "intent": "out_of_scope", "human_requested": false}
+{"text": "手机壳买白色款还是有线版", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我推荐个台灯哈", "intent": "presale.recommend", "human_requested": false}
+{"text": "华为智慧屏V55i-J和TCL 85Q6哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "小米12S Ultra和Redmi 10X拍照哪个强", "intent": "presale.compare", "human_requested": false}
+{"text": "快递员放驿站都不打电话哈", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我要退货吧", "intent": "aftersale.apply", "human_requested": false}
+{"text": "你真笨", "intent": "out_of_scope", "human_requested": false}
+{"text": "书包防水等级是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "在吗在吗 华为智慧屏V55i-J和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我看看订单到哪了哈", "intent": "order.query", "human_requested": false}
+{"text": "不想要了 退了吧 还没发货", "intent": "order.cancel", "human_requested": false}
+{"text": "我想取消昨天买的书包 给我转人工", "intent": "order.cancel", "human_requested": true}
+{"text": "空气炸锅有问题 我要退货呢", "intent": "aftersale.apply", "human_requested": false}
+{"text": "小米12S Ultra不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "买手机壳有什么推荐的", "intent": "presale.recommend", "human_requested": false}
+{"text": "快递员把索芙特Y01复古红扔门口就走了 电话都不打 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "把iPhone 12的颜色换成黑色 叫你们客服出来", "intent": "order.modify", "human_requested": true}
+{"text": "颜色选错了 换个42码的", "intent": "order.modify", "human_requested": false}
+{"text": "物流公司把我的件搞丢了 投诉哦", "intent": "logistics.complaint", "human_requested": false}
+{"text": "在吗在吗 收到货少了一件 要补发", "intent": "aftersale.apply", "human_requested": false}
+{"text": "小米12S Ultra预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "空气炸锅买了五天了怎么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "真是的 华为智慧屏V55i-J重复下单了 退一个", "intent": "order.cancel", "human_requested": false}
+{"text": "颜色选错了 换个256G的", "intent": "order.modify", "human_requested": false}
+{"text": "新款和标准版参数差多少嘛", "intent": "presale.compare", "human_requested": false}
+{"text": "H&U&W轻薄本不想要了 取消吧 给我转人工", "intent": "order.cancel", "human_requested": true}
+{"text": "我要退款吧", "intent": "aftersale.apply", "human_requested": false}
+{"text": "沙发垫充电要多久哈 别跟我说别的了转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "投诉 物流十天了还没到", "intent": "logistics.complaint", "human_requested": false}
+{"text": "不想要了 退了吧 还没发货嘛", "intent": "order.cancel", "human_requested": false}
+{"text": "TCL 75Q10的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "风扇什么时候能补上", "intent": "presale.stock", "human_requested": false}
+{"text": "物流轨迹半个月没动 我要投诉嘛 别跟我说别的了转人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "拜托 你们是官方旗舰店吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "这个手机多重啊哦", "intent": "presale.attr", "human_requested": false}
+{"text": "小米电视4A 70英寸仓库有货吗 急用 转人工", "intent": "presale.stock", "human_requested": true}
+{"text": "我的风扇发了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "什么破系统 我拍错型号了 能换金沙河挂面的另一款吗 转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "我要投诉快递呢 直接转人工吧", "intent": "logistics.complaint", "human_requested": true}
+{"text": "这个风扇黑色的还有吗呗", "intent": "presale.stock", "human_requested": false}
+{"text": "帮我查下拯救者Y9000P的物流 单子一直不动 另外我那笔退款到账了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "HAWEIAI Book的规格我想换", "intent": "order.modify", "human_requested": false}
+{"text": "iPhone 12这件其他 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "REDMI Turbo4 Pro能不能把8+128换成8+256", "intent": "order.modify", "human_requested": false}
+{"text": "满199减70是全场吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "有什么蓝牙音箱推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "这个HAWEIAI Book的定单帮我撤了", "intent": "order.cancel", "human_requested": false}
+{"text": "香奈儿5号淡香水的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "OPPO Find X8的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "订单地址写错了 怎么改...", "intent": "order.modify", "human_requested": false}
+{"text": "拯救者Y9000P那个快递到哪了 别机器人了 转人工", "intent": "logistics.track", "human_requested": true}
+{"text": "帮我看看我的订单状态！！", "intent": "order.query", "human_requested": false}
+{"text": "我最近的订单怎么样了！！ 给我转人工", "intent": "order.query", "human_requested": true}
+{"text": "怎么还没发货... 转人工谢谢", "intent": "logistics.track", "human_requested": true}
+{"text": "台灯买有线版还是无线版", "intent": "presale.compare", "human_requested": false}
+{"text": "老款跟标准版买哪个 我要人工", "intent": "presale.compare", "human_requested": true}
+{"text": "小米12S Ultra显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "蓝牙音箱保质期多久", "intent": "presale.attr", "human_requested": false}
+{"text": "你们客服是机器人吗呢", "intent": "out_of_scope", "human_requested": false}
+{"text": "退款审核要多久 帮我看看进度哈", "intent": "aftersale.track", "human_requested": false}
+{"text": "看看小米12S Ultra这笔单子是不是已支付", "intent": "order.query", "human_requested": false}
+{"text": "珂曼M01醉蔷薇和索芙特Y01复古红哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "包裹破了个大洞 快递公司说不管", "intent": "logistics.complaint", "human_requested": false}
+{"text": "今天几号", "intent": "out_of_scope", "human_requested": false}
+{"text": "退这个机械键盘", "intent": "aftersale.apply", "human_requested": false}
+{"text": "查下我最近的订单状态啊", "intent": "order.query", "human_requested": false}
+{"text": "我上周买的iPhone 12订单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "我要投诉快递 慢得离谱呀", "intent": "logistics.complaint", "human_requested": false}
+{"text": "小米电视4A 70英寸断货多久了 还补不补", "intent": "presale.stock", "human_requested": false}
+{"text": "运动鞋有问题 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "小米电视4A 70英寸预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "这个不要了 取消退款", "intent": "order.cancel", "human_requested": false}
+{"text": "纠结小米电视E65X和TCL 85Q6 帮我选", "intent": "presale.compare", "human_requested": false}
+{"text": "我上周买的珂曼M02干玫瑰订单在哪看 给我转人工", "intent": "order.query", "human_requested": true}
+{"text": "缺货的话大概多久到", "intent": "presale.stock", "human_requested": false}
+{"text": "什么时候到货 通知我下呢", "intent": "presale.stock", "human_requested": false}
+{"text": "想买个蓝牙音箱给我妈 有推荐吗哦", "intent": "presale.recommend", "human_requested": false}
+{"text": "保温杯有问题 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "你们支持以旧换新吗哦", "intent": "out_of_scope", "human_requested": false}
+{"text": "我退的洗面奶怎么样了 我要人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "真是的 TCL 65Q10这件不想买了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "连衣裙充电要多久", "intent": "presale.attr", "human_requested": false}
+{"text": "物流轨迹两天没动 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "东西不想要了运费谁承担啊", "intent": "out_of_scope", "human_requested": false}
+{"text": "香奈儿粉邂逅发货了吗 一直显示待发货", "intent": "logistics.track", "human_requested": false}
+{"text": "有什么书包推荐一下 转人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "领导生日 送什么合适", "intent": "presale.recommend", "human_requested": false}
+{"text": "索芙特Z03女王红发货了吗 一直显示待发货", "intent": "logistics.track", "human_requested": false}
+{"text": "空气炸锅我不要了 取消了吧", "intent": "order.cancel", "human_requested": false}
+{"text": "我要换货啊", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我想把空气炸锅换个256G的呢", "intent": "order.modify", "human_requested": false}
+{"text": "我上周买的十月稻田长粒香大米订单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "求推建书包 性价比高的", "intent": "presale.recommend", "human_requested": false}
+{"text": "我的连衣裙发了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "给爸妈看戏曲 求推荐电视", "intent": "presale.recommend", "human_requested": false}
+{"text": "催一下 索芙特Z03女王红这个订单什么状态了 转人工", "intent": "order.query", "human_requested": true}
+{"text": "账号注销怎么弄", "intent": "out_of_scope", "human_requested": false}
+{"text": "售后单审核过了吗！！", "intent": "aftersale.track", "human_requested": false}
+{"text": "我的退货你们受到没 处理到哪了", "intent": "aftersale.track", "human_requested": false}
+{"text": "我真是服了 这个怎么弄", "intent": "out_of_scope", "human_requested": false}
+{"text": "iPhone 12仓库有货吗 急用 给我转人工", "intent": "presale.stock", "human_requested": true}
+{"text": "投诉 物流两天了还没到 给我转人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "我上周买的iPhone 16 Pro订单在哪看 别机器人了 转人工", "intent": "order.query", "human_requested": true}
+{"text": "催一下发货", "intent": "logistics.track", "human_requested": false}
+{"text": "REDMI Turbo4 Pro明明写的是送货上门 结果扔快递柜", "intent": "logistics.complaint", "human_requested": false}
+{"text": "随便问问", "intent": "out_of_scope", "human_requested": false}
+{"text": "风扇什么时候能到", "intent": "logistics.track", "human_requested": false}
+{"text": "华为智慧屏V65i的电视类型和一个普通款差多少", "intent": "presale.attr", "human_requested": false}
+{"text": "我最近的订单怎么样了呀", "intent": "order.query", "human_requested": false}
+{"text": "这个收集多少钱", "intent": "presale.attr", "human_requested": false}
+{"text": "无语 不想要了 退了吧！！", "intent": "order.cancel", "human_requested": false}
+{"text": "下单下错了 取消掉！！", "intent": "order.cancel", "human_requested": false}
+{"text": "香奈儿5号淡香水显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "vivo S20的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "电饭煲和图片差太多了 我要退货呢", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这个保温杯多重啊", "intent": "presale.attr", "human_requested": false}
+{"text": "帮我看看订单到哪了呢", "intent": "order.query", "human_requested": false}
+{"text": "十月稻田长粒香大米的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "运费谁承担", "intent": "out_of_scope", "human_requested": false}
+{"text": "查下我的耳机物流到哪一步了呀", "intent": "logistics.track", "human_requested": false}
+{"text": "你吃饭了吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "想问下小米12S Ultra的运行内存", "intent": "presale.attr", "human_requested": false}
+{"text": "鼠标什么时候能补上", "intent": "presale.stock", "human_requested": false}
+{"text": "帮我退一下这个手机壳", "intent": "aftersale.apply", "human_requested": false}
+{"text": "看下我买的东西到哪了吧", "intent": "order.query", "human_requested": false}
+{"text": "拯救者Y9000P明明写的是送货上门 结果扔快递柜", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我上周买的Redmi 10X订单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "东西收到就是坏的 我要退货啊 给我转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "索芙特Z03女王红能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "什么鬼 退货的电饭煲退款进度查下 转人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "这个缺货了吗", "intent": "presale.stock", "human_requested": false}
+{"text": "帮我看看Redmi 10X这笔单子是不是已支付", "intent": "order.query", "human_requested": false}
+{"text": "什么破系统 我的小米电视4A 70英寸被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我的洗面奶发了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "退款显示退单完成 但钱没到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "金沙河挂面和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我推荐个适合打游戏的耳机... 别跟我说别的了转人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "查下我最近的订单状态哈", "intent": "order.query", "human_requested": false}
+{"text": "鼠标放水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "我的订单到哪一步了呀", "intent": "order.query", "human_requested": false}
+{"text": "iPhone 12带不带原装充电器", "intent": "presale.attr", "human_requested": false}
+{"text": "有线版跟无线版哪个划算呢", "intent": "presale.compare", "human_requested": false}
+{"text": "我的退货退款处理到哪了", "intent": "aftersale.track", "human_requested": false}
+{"text": "1加1等于几", "intent": "out_of_scope", "human_requested": false}
+{"text": "帮我看看哪款风扇好", "intent": "presale.recommend", "human_requested": false}
+{"text": "看下我买的东西到哪了 直接转人工吧", "intent": "order.query", "human_requested": true}
+{"text": "帮我退一下这个收集壳", "intent": "aftersale.apply", "human_requested": false}
+{"text": "HAWEIAI Book的包裹压扁了 里面都磕坏了 投诉快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "TCL 65Q10明明写的是送货上门 结果扔快递柜", "intent": "logistics.complaint", "human_requested": false}
+{"text": "iPhone 12不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "还没发货吧 帮我取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "帮我取消刚刚那个珂曼M03赤茶的订单", "intent": "order.cancel", "human_requested": false}
+{"text": "小米电视4A 70英寸的订单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "不想要了 退了吧 还没发货呢", "intent": "order.cancel", "human_requested": false}
+{"text": "TCL 65Q10的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "查下我的保温杯物流到哪一步了", "intent": "logistics.track", "human_requested": false}
+{"text": "帮我看看订单到哪了哦", "intent": "order.query", "human_requested": false}
+{"text": "iPhone 12的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "服了 MateBook13和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "充电器有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "这两个索芙特Z02少女红和珂曼M01醉蔷薇哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "还没发货吧 帮我取消！！", "intent": "order.cancel", "human_requested": false}
+{"text": "我要投诉快递 慢得离谱", "intent": "logistics.complaint", "human_requested": false}
+{"text": "催一下 有没有八千以内的电视 直接给我转人工别废话", "intent": "presale.recommend", "human_requested": true}
+{"text": "索芙特Y01复古红的产地是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "Redmi 10X的处理器具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "索芙特Z02少女红数量拍错了 改成两个", "intent": "order.modify", "human_requested": false}
+{"text": "包裹被扔坏了 要求物流给个说法！！", "intent": "logistics.complaint", "human_requested": false}
+{"text": "退货的手机退款进度查下", "intent": "aftersale.track", "human_requested": false}
+{"text": "什么时候能补货 到了说一声呗", "intent": "presale.stock", "human_requested": false}
+{"text": "香水哪款性价比高", "intent": "presale.recommend", "human_requested": false}
+{"text": "珂曼M02干玫瑰的订单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "麻烦帮我修改收货地址呗", "intent": "order.modify", "human_requested": false}
+{"text": "这个台灯256G的还有吗...", "intent": "presale.stock", "human_requested": false}
+{"text": "发货了吗 帮忙看下吧", "intent": "logistics.track", "human_requested": false}
+{"text": "女朋友用 帮忙推荐个彩妆", "intent": "presale.recommend", "human_requested": false}
+{"text": "订单列表里没有我买的香奈儿5号淡香水", "intent": "order.query", "human_requested": false}
+{"text": "TCL 65Q10带不带原装充电器", "intent": "presale.attr", "human_requested": false}
+{"text": "iPhone 12这件拍错了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "尺码拍错了 换中杯", "intent": "order.modify", "human_requested": false}
+{"text": "退款到账没", "intent": "aftersale.track", "human_requested": false}
+{"text": "拯救者Y9000P黑色的有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "TCL 75Q10这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "我买的Redmi 10X怎么还没到 都五天了了", "intent": "logistics.track", "human_requested": false}
+{"text": "拯救者Y9000P显示无货 还能买吗", "intent": "presale.stock", "human_requested": false}
+{"text": "改地址", "intent": "order.modify", "human_requested": false}
+{"text": "这个缺货了吗吧", "intent": "presale.stock", "human_requested": false}
+{"text": "金沙河挂面显示无货 还能买吗 转接真人", "intent": "presale.stock", "human_requested": true}
+{"text": "取消订单", "intent": "order.cancel", "human_requested": false}
+{"text": "索芙特Z03女王红用着过敏 不敢用了 退货 别机器人了 转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "拯救者Y9000P这个显卡能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "算了 不要了 帮我取消订单呗", "intent": "order.cancel", "human_requested": false}
+{"text": "我要退货 尺码不合适哈", "intent": "aftersale.apply", "human_requested": false}
+{"text": "口红券能用在香奈儿香水吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "买充电器有什么推荐的", "intent": "presale.recommend", "human_requested": false}
+{"text": "手机壳买了半个月了怎么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "看下我的售后处理得肿么样了", "intent": "aftersale.track", "human_requested": false}
+{"text": "我拍错型号了 能换拯救者Y9000P的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "华为智慧屏V55i-J这件拍错了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "收货地址改成公司", "intent": "order.modify", "human_requested": false}
+{"text": "珂曼M01醉蔷薇比索芙特Y01复古红贵在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "空气炸锅有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "我买的华为智慧屏V65i怎么还没到 都昨天了", "intent": "logistics.track", "human_requested": false}
+{"text": "秒杀什么时候开始", "intent": "out_of_scope", "human_requested": false}
+{"text": "我要投诉你们快递员呀", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我要换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这两款洗面奶推荐哪个吧", "intent": "presale.compare", "human_requested": false}
+{"text": "我的退款到哪一步了呢 我要人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "把蓝牙音箱换成黑色的", "intent": "order.modify", "human_requested": false}
+{"text": "香奈儿粉邂逅和香奈儿5号淡香水哪个好 别机器人了 转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "这个多重哦", "intent": "presale.attr", "human_requested": false}
+{"text": "东西坏了 换个新的呗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "包裹被扔坏了 要求物流给个说法", "intent": "logistics.complaint", "human_requested": false}
+{"text": "想入手个鼠标 推荐下", "intent": "presale.recommend", "human_requested": false}
+{"text": "小米12S Ultra的屏幕尺寸具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "索芙特Y01复古红的色号我不喜欢 换成另一个色号", "intent": "order.modify", "human_requested": false}
+{"text": "这个大号的什么时候有货呀", "intent": "presale.stock", "human_requested": false}
+{"text": "收集壳防水等级是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "这个订单我不要了 取消吧嘛", "intent": "order.cancel", "human_requested": false}
+{"text": "差一下我的钉单进度", "intent": "order.query", "human_requested": false}
+{"text": "华为智慧屏V55i-J有几个颜色可选", "intent": "presale.attr", "human_requested": false}
+{"text": "iPhone 16 Pro外包装全是水 泡坏了 要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "小米12S Ultra发活了吗 一直显示待发货 叫你们客服出来", "intent": "logistics.track", "human_requested": true}
+{"text": "快递丢了怎么办 我要投诉！！", "intent": "logistics.complaint", "human_requested": false}
+{"text": "金沙河挂面这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "香奈儿5号淡香水瓶身有裂痕 要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "在吗在吗 小米12S Ultra比iPhone 12贵在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "东西收到就是坏的 我要退货哦", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我前几天买的数据线到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "索芙特Z03女王红保质期快到了 我要退 转接真人", "intent": "aftersale.apply", "human_requested": true}
+{"text": "帮我推荐个适合出差的蓝牙音箱", "intent": "presale.recommend", "human_requested": false}
+{"text": "拍错了 帮我把索芙特Y01复古红取消", "intent": "order.cancel", "human_requested": false}
+{"text": "积分能换什么", "intent": "out_of_scope", "human_requested": false}
+{"text": "台灯买了三天了肿么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "洗面奶有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "十月稻田长粒香大米的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "新款跟标准版哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "都两天了怎么还没发货哈", "intent": "logistics.track", "human_requested": false}
+{"text": "3000左右预算 买哪个电视合适 人工客服", "intent": "presale.recommend", "human_requested": true}
+{"text": "订单列表里没有我买的Redmi 10X", "intent": "order.query", "human_requested": false}
+{"text": "金沙河挂面这件拍错了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "催一下 小米电视4A 70英寸比华为智慧屏V55i-J贵在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "老人用 求推荐手机 顺便问下这类有没有现货", "intent": "presale.recommend", "human_requested": false}
+{"text": "iPhone 12现在什么价", "intent": "presale.attr", "human_requested": false}
+{"text": "手机充电要多久", "intent": "presale.attr", "human_requested": false}
+{"text": "索芙特Z03女王红用了两天就不行了 要求换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "改一下钉单 东西换成256G", "intent": "order.modify", "human_requested": false}
+{"text": "我要取消订单啊 给我转人工", "intent": "order.cancel", "human_requested": true}
+{"text": "老款跟新款买哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "这个小米电视4A 70英寸的订单帮我撤了 另外问下另一单什么时候发货", "intent": "order.cancel", "human_requested": false}
+{"text": "iPhone 16 Pro这件其他 帮我走退货 人工客服", "intent": "aftersale.apply", "human_requested": true}
+{"text": "快递员放驿站都不打电话... 给我转人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "华为智慧屏V65i退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "对比下黑色款和老款", "intent": "presale.compare", "human_requested": false}
+{"text": "我要退货呢 给我转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "TCL 75Q10什么时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "下单下错了 取笑掉", "intent": "order.cancel", "human_requested": false}
+{"text": "纠结索芙特Z03女王红和珂曼M03赤茶 帮我选", "intent": "presale.compare", "human_requested": false}
+{"text": "我想取消昨天买的加湿器", "intent": "order.cancel", "human_requested": false}
+{"text": "索芙特Z03女王红预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "十月稻田长粒香大米产地怎么样", "intent": "presale.attr", "human_requested": false}
+{"text": "HAWEIAI Book明明写的是送货上门 结果扔快递柜 直接给我转人工别废话", "intent": "logistics.complaint", "human_requested": true}
+{"text": "我真是服了 人工客服都下班了吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "Redmi 10X外包装全是水 泡坏了 要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "这个用着过敏 要求退货退款呗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "小米手机专场满减多少", "intent": "out_of_scope", "human_requested": false}
+{"text": "OPPO Find X8的订单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "退款什么时候能到账呀", "intent": "aftersale.track", "human_requested": false}
+{"text": "搞什么 小米12S Ultra有几个颜色可选", "intent": "presale.attr", "human_requested": false}
+{"text": "这两个HAWEIAI Book和H&U&W轻薄本哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "想问下小米电视4A 70英寸的观看距离", "intent": "presale.attr", "human_requested": false}
+{"text": "小米12S Ultra还有几个 我先拍", "intent": "presale.stock", "human_requested": false}
+{"text": "学生党买什么充电器好 我要人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "我退的洗面奶怎么样了吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "退换货政策是什么嘛", "intent": "out_of_scope", "human_requested": false}
+{"text": "老款跟有线版哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "索芙特Y01复古红还有几个 我先拍", "intent": "presale.stock", "human_requested": false}
+{"text": "在吗在吗 日常通勤 求推荐彩妆", "intent": "presale.recommend", "human_requested": false}
+{"text": "小米电视E65X的订单编号能发我一下吗 转接真人", "intent": "order.query", "human_requested": true}
+{"text": "帮我退这个连衣裙 另外还有个单子也看下到哪了", "intent": "aftersale.apply", "human_requested": false}
+{"text": "iPhone 12那个快递到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "我退的充电器怎么样了呢", "intent": "aftersale.track", "human_requested": false}
+{"text": "你叫什么名字", "intent": "out_of_scope", "human_requested": false}
+{"text": "台灯买了五天了怎么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "我要退货 买小了吧", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这两个TCL 85Q6和小米电视E65X哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "在吗在吗 小米电视4A 70英寸带不带原装充电器", "intent": "presale.attr", "human_requested": false}
+{"text": "无线版跟有线版买哪个 转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "尺码拍错了 换黑色", "intent": "order.modify", "human_requested": false}
+{"text": "怎么修改收货地址里的默认手机号", "intent": "out_of_scope", "human_requested": false}
+{"text": "想买个连衣裙给女朋友 有推荐吗 我要人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "换货的珂曼M03赤茶什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "无语 我想改下规格", "intent": "order.modify", "human_requested": false}
+{"text": "我的订单到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "退款什么时候能到账啊", "intent": "aftersale.track", "human_requested": false}
+{"text": "都一个星期了怎么还没发货", "intent": "logistics.track", "human_requested": false}
+{"text": "老师生日 送什么合适哦", "intent": "presale.recommend", "human_requested": false}
+{"text": "帮我推建个收集壳", "intent": "presale.recommend", "human_requested": false}
+{"text": "我真是服了 我要投诉你们快递员", "intent": "logistics.complaint", "human_requested": false}
+{"text": "麻烦转人工", "intent": "out_of_scope", "human_requested": true}
+{"text": "索芙特Y01复古红能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "会员有什么权益嘛", "intent": "out_of_scope", "human_requested": false}
+{"text": "拯救者Y9000P和H&U&W轻薄本买哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "拯救者Y9000P没库存了 到货通知怎么弄", "intent": "presale.stock", "human_requested": false}
+{"text": "急死了 iPhone 12能不能把8+128换成8+256", "intent": "order.modify", "human_requested": false}
+{"text": "快递一直放驿站不送 我要投诉嘛", "intent": "logistics.complaint", "human_requested": false}
+{"text": "屏幕多大的呀", "intent": "presale.attr", "human_requested": false}
+{"text": "华为智慧屏V65i跟TCL 85Q6差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "蓝牙耳机和图片差太多了 我要退货哦", "intent": "aftersale.apply", "human_requested": false}
+{"text": "爸妈用 帮忙推荐个手机", "intent": "presale.recommend", "human_requested": false}
+{"text": "物流轨迹十天没动 我要投诉呗", "intent": "logistics.complaint", "human_requested": false}
+{"text": "查一下索芙特Z02少女红到哪了 急用", "intent": "logistics.track", "human_requested": false}
+{"text": "拍错了 把华为Mate40 Pro取消 人工客服", "intent": "order.cancel", "human_requested": true}
+{"text": "取消了吧 还没发货呗 我要人工", "intent": "order.cancel", "human_requested": true}
+{"text": "香奈儿5号淡香水还有几个 我先拍", "intent": "presale.stock", "human_requested": false}
+{"text": "OPPO Find X8数量拍错了 改成两个 给我转人工", "intent": "order.modify", "human_requested": true}
+{"text": "这两款洗面奶推荐哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "HAWEIAI Book的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "你们支持以旧换新吗嘛", "intent": "out_of_scope", "human_requested": false}
+{"text": "拍错了 帮我把TCL 65Q10取消", "intent": "order.cancel", "human_requested": false}
+{"text": "耳机有现货吗呗", "intent": "presale.stock", "human_requested": false}
+{"text": "想问下金沙河挂面的产地", "intent": "presale.attr", "human_requested": false}
+{"text": "我要修改订单", "intent": "order.modify", "human_requested": false}
+{"text": "多拍了一单 取消索芙特Z02少女红", "intent": "order.cancel", "human_requested": false}
+{"text": "多拍了一单 取消拯救者Y9000P 另外问下另一单什么时候发货", "intent": "order.cancel", "human_requested": false}
+{"text": "你们的退货规则说下", "intent": "out_of_scope", "human_requested": false}
+{"text": "这个加湿器多少钱！！", "intent": "presale.attr", "human_requested": false}
+{"text": "拯救者Y9000P这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "我前天下的单怎么找不到了", "intent": "order.query", "human_requested": false}
+{"text": "拯救者Y9000P还有几个 我先拍", "intent": "presale.stock", "human_requested": false}
+{"text": "想买个充电器给我妈 有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "这个有什么颜色啊 转人工谢谢", "intent": "presale.attr", "human_requested": true}
+{"text": "这个空气炸锅现在有货吗啊", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone 12外壳翘起来了 质量问题要退", "intent": "aftersale.apply", "human_requested": false}
+{"text": "书包我不要了 取消了吧呗 转人工谢谢", "intent": "order.cancel", "human_requested": true}
+{"text": "我的金沙河挂面被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "我买了几单了 帮我列一下", "intent": "order.query", "human_requested": false}
+{"text": "我最近的订单怎么样了哦", "intent": "order.query", "human_requested": false}
+{"text": "我的钉单到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "偏远地区包邮吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "打游戏 求推荐电视", "intent": "presale.recommend", "human_requested": false}
+{"text": "急死了 这两个珂曼M02干玫瑰和珂曼M03赤茶哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "小米电视4A 70英寸显示签收了 但我没收到 人工客服", "intent": "logistics.track", "human_requested": true}
+{"text": "鼠标我不要了 取笑了吧", "intent": "order.cancel", "human_requested": false}
+{"text": "金沙河挂面是否有机怎么样", "intent": "presale.attr", "human_requested": false}
+{"text": "华为智慧屏V65i黑色的有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "快递员把珂曼M02干玫瑰扔门口就走了 电话都不打 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "有什么便宜好用的电饭煲推荐哈", "intent": "presale.recommend", "human_requested": false}
+{"text": "我买的东西到哪一步了 定单里看不到", "intent": "order.query", "human_requested": false}
+{"text": "有线版和Pro版哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "东西坏了 换个新的呢", "intent": "aftersale.apply", "human_requested": false}
+{"text": "什么鬼 下单的时候地址选错了 改一下 我要人工", "intent": "order.modify", "human_requested": true}
+{"text": "收集壳有问题 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我买的东西发货了吗哈 我要人工", "intent": "order.query", "human_requested": true}
+{"text": "数量买多了 帮我改成一件吧", "intent": "order.modify", "human_requested": false}
+{"text": "无语 售后处理得怎么样了", "intent": "aftersale.track", "human_requested": false}
+{"text": "无语 珂曼M01醉蔷薇比索芙特Y01复古红贵在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "风扇防水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "退款什么时候能到账嘛", "intent": "aftersale.track", "human_requested": false}
+{"text": "REDMI Turbo4 Pro屏幕有划痕 全新未拆能换吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "退货的蓝牙耳机退款进度查下！！", "intent": "aftersale.track", "human_requested": false}
+{"text": "华为Mate40 Pro带不带原装充电器", "intent": "presale.attr", "human_requested": false}
+{"text": "TCL 85Q6显示无货 还能买吗", "intent": "presale.stock", "human_requested": false}
+{"text": "物流轨迹十天没动 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "索芙特Z03女王红重复下单了 退一个 转接真人", "intent": "order.cancel", "human_requested": true}
+{"text": "东西坏了 换个新的哦", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我取消刚刚那个iPhone 12的订单", "intent": "order.cancel", "human_requested": false}
+{"text": "十月稻田长粒香大米这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "查下我的手机壳物流到哪一步了 给我转人工", "intent": "logistics.track", "human_requested": true}
+{"text": "下单下错了 取消掉哈", "intent": "order.cancel", "human_requested": false}
+{"text": "vivo S20预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "物流轨迹五天没动 我要投诉啊", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我真是服了 下单的时候地址选错了 改一下呀", "intent": "order.modify", "human_requested": false}
+{"text": "我要退货 买小了呢", "intent": "aftersale.apply", "human_requested": false}
+{"text": "Redmi 10X还没发活 直接取消", "intent": "order.cancel", "human_requested": false}
+{"text": "这个坏了 换一个", "intent": "aftersale.apply", "human_requested": false}
+{"text": "iPhone 12的运行内存具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "看下我的售后处理得怎么样了哦", "intent": "aftersale.track", "human_requested": false}
+{"text": "数量买多了 改成一件", "intent": "order.modify", "human_requested": false}
+{"text": "退款到账了吗吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "求推荐", "intent": "presale.recommend", "human_requested": false}
+{"text": "华为智慧屏V55i-J和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这个华为智慧屏V55i-J的订单撤了 给我转人工", "intent": "order.cancel", "human_requested": true}
+{"text": "拍错了 帮我把Redmi 10X取消", "intent": "order.cancel", "human_requested": false}
+{"text": "金沙河挂面有异味 不敢用了 退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我看看哪款充电器好", "intent": "presale.recommend", "human_requested": false}
+{"text": "MateBook13那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "珂曼M03赤茶和珂曼M01醉蔷薇买哪个划算 别机器人了 转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "包裹被扔坏了 要求物流给个说法哈", "intent": "logistics.complaint", "human_requested": false}
+{"text": "在不在", "intent": "out_of_scope", "human_requested": false}
+{"text": "帮我查下H&U&W轻薄本的物流 单子一直不动 顺便看下我另一个单子到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "这个是{m}材质的吗...", "intent": "presale.attr", "human_requested": false}
+{"text": "买重了 想退一个华为Mate40 Pro 顺便看下我另一个快递到哪了", "intent": "aftersale.apply", "human_requested": false}
+{"text": "快递员把TCL 85Q6扔门口就走了 电话都不打 我要投诉 转接真人", "intent": "logistics.complaint", "human_requested": true}
+{"text": "快递员放驿站都不打电话嘛", "intent": "logistics.complaint", "human_requested": false}
+{"text": "售后处理得怎么样了呗", "intent": "aftersale.track", "human_requested": false}
+{"text": "Redmi 10X发货了吗 一直显示待发货", "intent": "logistics.track", "human_requested": false}
+{"text": "这个数据线现在有货吗 我要人工", "intent": "presale.stock", "human_requested": true}
+{"text": "我的退款到哪一步了吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "十月稻田长粒香大米出库了没 等得有点急 别机器人了 转人工", "intent": "logistics.track", "human_requested": true}
+{"text": "TCL 85Q6屏幕有划痕 全新未拆能换吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "缺货的话大概多久到呗", "intent": "presale.stock", "human_requested": false}
+{"text": "搞什么 拯救者Y9000P的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "iPhone 12这个屏幕尺寸能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "约会用的彩妆推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "珂曼M01醉蔷薇跟索芙特Y01复古红怎么选 都是同价位", "intent": "presale.compare", "human_requested": false}
+{"text": "把Redmi 10X的颜色换成黑色", "intent": "order.modify", "human_requested": false}
+{"text": "拍错了 帮我把iPhone 12取消", "intent": "order.cancel", "human_requested": false}
+{"text": "物流轨迹三天没动 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "送领导买什么好", "intent": "presale.recommend", "human_requested": false}
+{"text": "我的华为智慧屏V65i被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "快递员私自签收了 我根本没收到索芙特Y01复古红 叫你们客服出来", "intent": "logistics.complaint", "human_requested": true}
+{"text": "转人工 不想跟机器人说话", "intent": "out_of_scope", "human_requested": true}
+{"text": "换货的华为智慧屏V65i什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "预算500以内 想买个香水 有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "支持货到付款吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "小米电视4A 70英寸那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "这个沙发垫多重啊...", "intent": "presale.attr", "human_requested": false}
+{"text": "好家伙 这个有什么颜色啊", "intent": "presale.attr", "human_requested": false}
+{"text": "帮我取消刚刚那个Redmi 10X的订单 顺便帮我查下还有个单子的状态", "intent": "order.cancel", "human_requested": false}
+{"text": "这个电饭煲多少钱", "intent": "presale.attr", "human_requested": false}
+{"text": "我要投诉派件员 态度太差了嘛", "intent": "logistics.complaint", "human_requested": false}
+{"text": "快递员私自签收了 我根本没收到珂曼M02干玫瑰", "intent": "logistics.complaint", "human_requested": false}
+{"text": "TCL 85Q6这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "我要投诉派件员 态度太差了哦", "intent": "logistics.complaint", "human_requested": false}
+{"text": "iPhone 12显示签收了 但我没收到", "intent": "logistics.track", "human_requested": false}
+{"text": "这个充电器是官方正品吗 转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "十月稻田长粒香大米的订单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "我想取消昨天买的蓝牙音箱", "intent": "order.cancel", "human_requested": false}
+{"text": "真人客服", "intent": "out_of_scope", "human_requested": true}
+{"text": "有没有一百以内的彩妆", "intent": "presale.recommend", "human_requested": false}
+{"text": "华为Mate40 Pro退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "iPhone 12和小米12S Ultra哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "HAWEIAI Book数量拍错了 改成两个", "intent": "order.modify", "human_requested": false}
+{"text": "想入手个蓝牙耳机 推荐下哈 我要人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "看下我的售后处理得怎么样了嘛", "intent": "aftersale.track", "human_requested": false}
+{"text": "iPhone 12这个运行内存能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "这两款耳机推荐哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "看下我的售后处理得怎么样了哈", "intent": "aftersale.track", "human_requested": false}
+{"text": "快递员直接放门口都没通知 投诉呗", "intent": "logistics.complaint", "human_requested": false}
+{"text": "退款的金沙河挂面审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "订单列表里没有我买的十月稻田长粒香大米 人工客服", "intent": "order.query", "human_requested": true}
+{"text": "机械键盘和图片差太多了 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "iPhone 16 Pro的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "多少钱", "intent": "presale.attr", "human_requested": false}
+{"text": "订单列表里没有我买的珂曼M03赤茶", "intent": "order.query", "human_requested": false}
+{"text": "办公用的笔记本推荐一下 给我转人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "金沙河挂面的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "帮我查下REDMI Turbo4 Pro的物流 单子一直不动", "intent": "logistics.track", "human_requested": false}
+{"text": "退款的珂曼M02干玫瑰审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "拍错了 取消重新拍吧", "intent": "order.cancel", "human_requested": false}
+{"text": "真是的 香奈儿5号淡香水的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "订单里手机号写错了 帮我改", "intent": "order.modify", "human_requested": false}
+{"text": "我的台灯发货了没有", "intent": "order.query", "human_requested": false}
+{"text": "这个金沙河挂面的订单帮我撤了", "intent": "order.cancel", "human_requested": false}
+{"text": "这个订单我不要了 取消吧吧", "intent": "order.cancel", "human_requested": false}
+{"text": "保修多久啊呗", "intent": "out_of_scope", "human_requested": false}
+{"text": "你们多久能送达 一般嘛", "intent": "out_of_scope", "human_requested": false}
+{"text": "哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "华为智慧屏V65i的分辨率具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "超七天还能申请售后吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "哎 iPhone 12什么时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "你好呀", "intent": "out_of_scope", "human_requested": false}
+{"text": "急死了 HAWEIAI Book的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "客服出来", "intent": "out_of_scope", "human_requested": true}
+{"text": "这个坏了 换一个嘛", "intent": "aftersale.apply", "human_requested": false}
+{"text": "沙发垫充电要多久", "intent": "presale.attr", "human_requested": false}
+{"text": "索芙特Z03女王红仓库有货吗 急用", "intent": "presale.stock", "human_requested": false}
+{"text": "续航能撑多久", "intent": "presale.attr", "human_requested": false}
+{"text": "自己用 帮忙推荐个香水", "intent": "presale.recommend", "human_requested": false}
+{"text": "我想取消昨天买的蓝牙耳机", "intent": "order.cancel", "human_requested": false}
+{"text": "退款失败了 让我重新提交 什么原因", "intent": "aftersale.track", "human_requested": false}
+{"text": "帮我取消这个订单啊", "intent": "order.cancel", "human_requested": false}
+{"text": "有什么便宜好用的连衣裙推荐", "intent": "presale.recommend", "human_requested": false}
+{"text": "你好", "intent": "out_of_scope", "human_requested": false}
+{"text": "搞什么 REDMI Turbo4 Pro那笔订单付款成功了没 直接给我转人工别废话", "intent": "order.query", "human_requested": true}
+{"text": "香奈儿粉邂逅这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "手机买了一个星期了怎么还没到！！ 另外帮我查下我的订单状态", "intent": "logistics.track", "human_requested": false}
+{"text": "我想把书包换个黑色的", "intent": "order.modify", "human_requested": false}
+{"text": "拍错了 取消重新拍...", "intent": "order.cancel", "human_requested": false}
+{"text": "华为智慧屏V55i-J跟TCL 85Q6差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "这两款蓝牙音箱推荐哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "查一下华为智慧屏V65i到哪了 急用", "intent": "logistics.track", "human_requested": false}
+{"text": "能帮我催下别的平台快递吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "取消", "intent": "order.cancel", "human_requested": false}
+{"text": "退款进度查下", "intent": "aftersale.track", "human_requested": false}
+{"text": "发票能开个人抬头吗呗", "intent": "out_of_scope", "human_requested": false}
+{"text": "十月稻田长粒香大米有异味 不敢用了 退货 转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "iPhone 12和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这个加湿器大号的还有吗", "intent": "presale.stock", "human_requested": false}
+{"text": "下单的时候地址选错了 改一下...", "intent": "order.modify", "human_requested": false}
+{"text": "取消了吧 还没发货啊", "intent": "order.cancel", "human_requested": false}
+{"text": "TCL 85Q6的售后单号查一下进度 另外我那单退货的件到哪了", "intent": "aftersale.track", "human_requested": false}
+{"text": "有什么便宜的彩妆 学生党", "intent": "presale.recommend", "human_requested": false}
+{"text": "我要退货 买小了哦 直接转人工吧", "intent": "aftersale.apply", "human_requested": true}
+{"text": "帮我申请退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "退款审核要多久 帮我看看进度呢 给我转人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "退款的香奈儿5号淡香水审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "看下订单处理到哪了呢", "intent": "order.query", "human_requested": false}
+{"text": "优惠券过期了能补吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "订单列表里没有我买的索芙特Z02少女红 叫你们客服出来", "intent": "order.query", "human_requested": true}
+{"text": "索芙特Y01复古红比珂曼M01醉蔷薇贵在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "预算8000以内 想买个手机 有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "纸质发票怎么补开", "intent": "out_of_scope", "human_requested": false}
+{"text": "丢件了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我的账号被冻结了", "intent": "out_of_scope", "human_requested": false}
+{"text": "这两款蓝牙耳机有神马区别", "intent": "presale.compare", "human_requested": false}
+{"text": "有没有500以内的彩妆", "intent": "presale.recommend", "human_requested": false}
+{"text": "急死了 香奈儿5号淡香水现在什么价", "intent": "presale.attr", "human_requested": false}
+{"text": "香奈儿粉邂逅还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "物流信息怎么一直不更新呢 转人工谢谢", "intent": "logistics.track", "human_requested": true}
+{"text": "华为智慧屏V55i-J下架了 还会上吗 转接真人", "intent": "presale.stock", "human_requested": true}
+{"text": "拯救者Y9000P和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "HAWEIAI Book的内存是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "我想把风扇换个42码的", "intent": "order.modify", "human_requested": false}
+{"text": "哎 拯救者Y9000P退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "耳机和图片差太多了 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "你们多久能送达 一般！！", "intent": "out_of_scope", "human_requested": false}
+{"text": "小米12S Ultra的定单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "质量有问题 我要退货退款... 直接转人工吧", "intent": "aftersale.apply", "human_requested": true}
+{"text": "自用 求推荐香水", "intent": "presale.recommend", "human_requested": false}
+{"text": "我真是服了 讲个笑话呗", "intent": "out_of_scope", "human_requested": false}
+{"text": "Redmi 10X和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "买耳机有什么推荐的", "intent": "presale.recommend", "human_requested": false}
+{"text": "这个书包多重啊", "intent": "presale.attr", "human_requested": false}
+{"text": "帮我查下物流吧", "intent": "logistics.track", "human_requested": false}
+{"text": "MateBook13重复下单了 退一个", "intent": "order.cancel", "human_requested": false}
+{"text": "我的退款到哪一步了哈", "intent": "aftersale.track", "human_requested": false}
+{"text": "我的退货退款进度到哪了", "intent": "aftersale.track", "human_requested": false}
+{"text": "拍错了 帮我把小米12S Ultra取消", "intent": "order.cancel", "human_requested": false}
+{"text": "投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "这两款差在哪 买哪个... 给我转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "纠结香奈儿5号淡香水和香奈儿粉邂逅 帮我选", "intent": "presale.compare", "human_requested": false}
+{"text": "不要了 帮我退掉嘛", "intent": "order.cancel", "human_requested": false}
+{"text": "查一下十月稻田长粒香大米到哪了 急用", "intent": "logistics.track", "human_requested": false}
+{"text": "帮我查下小米电视E65X的物流 单子一直不动", "intent": "logistics.track", "human_requested": false}
+{"text": "TCL 75Q10重复下单了 退一个", "intent": "order.cancel", "human_requested": false}
+{"text": "这两款沙发垫有什么区别", "intent": "presale.compare", "human_requested": false}
+{"text": "发火了吗 帮忙看下", "intent": "logistics.track", "human_requested": false}
+{"text": "拯救者Y9000P的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "我要投诉你们快递员", "intent": "logistics.complaint", "human_requested": false}
+{"text": "数据线防水吗！！", "intent": "presale.attr", "human_requested": false}
+{"text": "我真是服了 我的耳机发货了没有", "intent": "order.query", "human_requested": false}
+{"text": "订单列表里没有我买的金沙河挂面", "intent": "order.query", "human_requested": false}
+{"text": "退货的耳机退款进度查下吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "拯救者Y9000P丢件了 快第公司一直不给说法", "intent": "logistics.complaint", "human_requested": false}
+{"text": "华为智慧屏V65i和小米电视4A 70英寸哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "珂曼M01醉蔷薇比索芙特Z03女王红贵在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "这个沙发垫是官方正品吗", "intent": "presale.attr", "human_requested": false}
+{"text": "送女朋友买什么电视好", "intent": "presale.recommend", "human_requested": false}
+{"text": "退款的拯救者Y9000P审核通过了吗 顺便问下换货的什么时候寄", "intent": "aftersale.track", "human_requested": false}
+{"text": "自己用 帮忙推荐个电视", "intent": "presale.recommend", "human_requested": false}
+{"text": "快递到五天了了 一直停在转运中心", "intent": "logistics.track", "human_requested": false}
+{"text": "买哪个", "intent": "presale.recommend", "human_requested": false}
+{"text": "我买的十月稻田长粒香大米怎么还没到 都十来天了", "intent": "logistics.track", "human_requested": false}
+{"text": "第一次买电视 有什么入门款", "intent": "presale.recommend", "human_requested": false}
+{"text": "珂曼M01醉蔷薇用了两天就不行了 要求换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "快递员把小米12S Ultra扔门口就走了 电话都不打 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "洗面奶有多大内存", "intent": "presale.attr", "human_requested": false}
+{"text": "纠结华为智慧屏V55i-J和TCL 65Q10 帮我选 人工客服", "intent": "presale.compare", "human_requested": true}
+{"text": "Redmi 10X那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "还有现货吗 留一件", "intent": "presale.stock", "human_requested": false}
+{"text": "纠结新款和白色款 帮我选下", "intent": "presale.compare", "human_requested": false}
+{"text": "预算一千以内 想买个香水 有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "帮我差下物流", "intent": "logistics.track", "human_requested": false}
+{"text": "拯救者Y9000P丢件了 快递公司一直不给说法", "intent": "logistics.complaint", "human_requested": false}
+{"text": "索芙特Y01复古红保质期快到了 我要退", "intent": "aftersale.apply", "human_requested": false}
+{"text": "东西收到就是坏的 我要退货吧", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我看看钉单到哪了", "intent": "order.query", "human_requested": false}
+{"text": "HAWEIAI Book这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "沙发垫什么时候能到呢", "intent": "logistics.track", "human_requested": false}
+{"text": "小米12S Ultra和iPhone 12买哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "麻烦查下我的订单嘛", "intent": "order.query", "human_requested": false}
+{"text": "退款的iPhone 12审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "我的小米电视4A 70英寸被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "什么时候到货 通知我下呀", "intent": "presale.stock", "human_requested": false}
+{"text": "风扇有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "好家伙 麻烦问一下", "intent": "out_of_scope", "human_requested": false}
+{"text": "把洗面奶换成L码的哦", "intent": "order.modify", "human_requested": false}
+{"text": "TCL 75Q10退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "帮我写个好评文案", "intent": "out_of_scope", "human_requested": false}
+{"text": "把华为智慧屏V65i的颜色换成黑色", "intent": "order.modify", "human_requested": false}
+{"text": "小米12S Ultra下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "算了 不要了 帮我取消订单吧", "intent": "order.cancel", "human_requested": false}
+{"text": "小米12S Ultra的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "小米12S Ultra的收货地址改一下 我搬家了 直接给我转人工别废话", "intent": "order.modify", "human_requested": true}
+{"text": "我要退货 钱退给我呀", "intent": "aftersale.apply", "human_requested": false}
+{"text": "iPhone 16 Pro用了两天就不行了 要求换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "东西受到就是坏的 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "送女朋友买什么彩妆好 直接给我转人工别废话", "intent": "presale.recommend", "human_requested": true}
+{"text": "我的售后单到哪个环节了吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "你是男的女的", "intent": "out_of_scope", "human_requested": false}
+{"text": "真是绝了 我要取消订单", "intent": "order.cancel", "human_requested": false}
+{"text": "下单下错了 取消掉", "intent": "order.cancel", "human_requested": false}
+{"text": "尺码拍错了 换白色", "intent": "order.modify", "human_requested": false}
+{"text": "拯救者Y9000P和HAWEIAI Book续航差多少", "intent": "presale.compare", "human_requested": false}
+{"text": "快递什么时候更新轨迹呗 另外帮我查下我的订单状态", "intent": "logistics.track", "human_requested": false}
+{"text": "小米电视E65X的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "有没有8000以内的手机", "intent": "presale.recommend", "human_requested": false}
+{"text": "我的小米电视E65X被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "买蓝牙音箱有什么推荐的 我要人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "尺码拍错了 换大号", "intent": "order.modify", "human_requested": false}
+{"text": "看看我的订单状态", "intent": "order.query", "human_requested": false}
+{"text": "手机壳用三天就坏了 要求退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我改一下订单数量...", "intent": "order.modify", "human_requested": false}
+{"text": "定单列表里没有我买的索芙特Y01复古红", "intent": "order.query", "human_requested": false}
+{"text": "会员到期了权益还在吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "索芙特Z02少女红什么时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "我的电饭煲订单怎么样了 直接转人工吧", "intent": "order.query", "human_requested": true}
+{"text": "OPPO Find X8下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "我的退货单 商家审核未通过 怎么申诉", "intent": "aftersale.track", "human_requested": false}
+{"text": "退款进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "真是的 香奈儿5号淡香水跟香奈儿粉邂逅差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "索芙特Z03女王红这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "查下我最近的订单状态呗 别跟我说别的了转人工", "intent": "order.query", "human_requested": true}
+{"text": "Redmi 10X能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "快递员私自签收了 我根本没收到小米12S Ultra", "intent": "logistics.complaint", "human_requested": false}
+{"text": "查一下我的订单进度", "intent": "order.query", "human_requested": false}
+{"text": "我前几天买的蓝牙音箱到哪一步了 别跟我说别的了转人工", "intent": "order.query", "human_requested": true}
+{"text": "发货了吗 帮忙看下", "intent": "logistics.track", "human_requested": false}
+{"text": "小米12S Ultra能不能换个收货电话 给我转人工", "intent": "order.modify", "human_requested": true}
+{"text": "左边没声音了 我要退货 我要人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "这两款差在哪 买哪个嘛", "intent": "presale.compare", "human_requested": false}
+{"text": "气死我了 这个用着过敏 要求退货退款哦", "intent": "aftersale.apply", "human_requested": false}
+{"text": "东西坏了 换个新的", "intent": "aftersale.apply", "human_requested": false}
+{"text": "纠结拯救者Y9000P和HAWEIAI Book 帮我选", "intent": "presale.compare", "human_requested": false}
+{"text": "查下我的风扇物流到哪一步了", "intent": "logistics.track", "human_requested": false}
+{"text": "爸妈用 帮忙推荐个电视", "intent": "presale.recommend", "human_requested": false}
+{"text": "算了 不要了 帮我取消订单哈", "intent": "order.cancel", "human_requested": false}
+{"text": "申请退款被拒了 为什么", "intent": "aftersale.track", "human_requested": false}
+{"text": "这个HAWEIAI Book的订单帮我撤了", "intent": "order.cancel", "human_requested": false}
+{"text": "iPhone 12丢件了 快第公司一直不给说法", "intent": "logistics.complaint", "human_requested": false}
+{"text": "快递员直接放门口都没通知 投诉吧", "intent": "logistics.complaint", "human_requested": false}
+{"text": "有什么电饭煲推荐一下 顺便问下这类的一般什么材质", "intent": "presale.recommend", "human_requested": false}
+{"text": "真是绝了 黑色款和Pro版参数差多少吧", "intent": "presale.compare", "human_requested": false}
+{"text": "这个空气炸锅大号的还有吗...", "intent": "presale.stock", "human_requested": false}
+{"text": "珂曼M01醉蔷薇数量拍错了 改成两个", "intent": "order.modify", "human_requested": false}
+{"text": "充电器什么时候能到", "intent": "logistics.track", "human_requested": false}
+{"text": "蓝牙音箱我不要了 取消了吧", "intent": "order.cancel", "human_requested": false}
+{"text": "这个是{m}材质的吗哈", "intent": "presale.attr", "human_requested": false}
+{"text": "连衣裙什么时候能补上", "intent": "presale.stock", "human_requested": false}
+{"text": "退款的REDMI Turbo4 Pro审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "我想改下规格", "intent": "order.modify", "human_requested": false}
+{"text": "有线版对比无线版 哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "有人在吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "金沙河挂面数量拍错了 改成两个", "intent": "order.modify", "human_requested": false}
+{"text": "保修多久啊", "intent": "out_of_scope", "human_requested": false}
+{"text": "你们多久能送达 一般呀", "intent": "out_of_scope", "human_requested": false}
+{"text": "充电器换个颜色哈", "intent": "order.modify", "human_requested": false}
+{"text": "8000以内预算 买哪个手机合适", "intent": "presale.recommend", "human_requested": false}
+{"text": "账号密码忘了怎么找回", "intent": "out_of_scope", "human_requested": false}
+{"text": "帮我取消这个订单", "intent": "order.cancel", "human_requested": false}
+{"text": "华为Mate40 Pro价格是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "蓝牙音箱防水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "我要投诉你们快递员哈", "intent": "logistics.complaint", "human_requested": false}
+{"text": "拍错了 把Redmi 10X取消", "intent": "order.cancel", "human_requested": false}
+{"text": "书包买了半个月了怎么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "客厅看剧用的电视推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "小米电视4A 70英寸的受后单号查一下进度 转接真人", "intent": "aftersale.track", "human_requested": true}
+{"text": "你会说话吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "服了 iPhone 12这个屏幕尺寸能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "拯救者Y9000P断货多久了 还补不补", "intent": "presale.stock", "human_requested": false}
+{"text": "珂曼M01醉蔷薇用着过敏 不敢用了 退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "iPhone 12用了两天就不行了 要求换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我想取消昨天买的鼠标呗", "intent": "order.cancel", "human_requested": false}
+{"text": "十月稻田长粒香大米那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "空气炸锅什么时候能补上", "intent": "presale.stock", "human_requested": false}
+{"text": "优惠券没用上 我重新下单 先取消", "intent": "order.cancel", "human_requested": false}
+{"text": "老款对比白色款 哪个值得买 直接转人工吧", "intent": "presale.compare", "human_requested": true}
+{"text": "转人工", "intent": "out_of_scope", "human_requested": true}
+{"text": "换个颜色", "intent": "order.modify", "human_requested": false}
+{"text": "买二送一是怎么算的", "intent": "out_of_scope", "human_requested": false}
+{"text": "快递员把OPPO Find X8扔门口就走了 电话都不打 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "充电器有现货吗哈", "intent": "presale.stock", "human_requested": false}
+{"text": "索芙特Z02少女红的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "会员怎么取消自动续费", "intent": "out_of_scope", "human_requested": false}
+{"text": "服了 订单列表里没有我买的十月稻田长粒香大米", "intent": "order.query", "human_requested": false}
+{"text": "这个不要了 取消退款！！", "intent": "order.cancel", "human_requested": false}
+{"text": "索芙特Z02少女红的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "服了 蓝牙耳机什么时候能补上", "intent": "presale.stock", "human_requested": false}
+{"text": "我的退款到哪一步了嘛", "intent": "aftersale.track", "human_requested": false}
+{"text": "十月稻田长粒香大米外包装全是水 泡坏了 要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "蓝牙耳机换个颜色呗", "intent": "order.modify", "human_requested": false}
+{"text": "Redmi 10X用了两天就不行了 要求换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这个保温杯是官方正品吗", "intent": "presale.attr", "human_requested": false}
+{"text": "香奈儿粉邂逅这件拍错了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这个空气炸锅L码的还有吗...", "intent": "presale.stock", "human_requested": false}
+{"text": "我的蓝牙耳机订单怎么样了哦", "intent": "order.query", "human_requested": false}
+{"text": "烦死了 我的运动鞋发了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "运动鞋续航多久...", "intent": "presale.attr", "human_requested": false}
+{"text": "屏幕多大的！！", "intent": "presale.attr", "human_requested": false}
+{"text": "地址填错了 帮我改一下呗", "intent": "order.modify", "human_requested": false}
+{"text": "iPhone 12从上周前就在路上了 一直没消息", "intent": "logistics.track", "human_requested": false}
+{"text": "H&U&W轻薄本的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "我的数据线订单怎么样了啊", "intent": "order.query", "human_requested": false}
+{"text": "华为智慧屏V55i-J断货多久了 还补不补 直接给我转人工别废话", "intent": "presale.stock", "human_requested": true}
+{"text": "这个手机壳42码的还有吗", "intent": "presale.stock", "human_requested": false}
+{"text": "Redmi 10X退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "想入手个空气炸锅 推荐下", "intent": "presale.recommend", "human_requested": false}
+{"text": "我拍错型号了 能换金沙河挂面的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我买的十月稻田长粒香大米怎么还没到 都上周了", "intent": "logistics.track", "human_requested": false}
+{"text": "洗面奶充电要多久", "intent": "presale.attr", "human_requested": false}
+{"text": "投诉 物流十天了还没到哦", "intent": "logistics.complaint", "human_requested": false}
+{"text": "赠品什么时候发", "intent": "out_of_scope", "human_requested": false}
+{"text": "看看订单到哪了", "intent": "order.query", "human_requested": false}
+{"text": "帮我推荐个空气炸锅呢 另外这种的一般什么价位", "intent": "presale.recommend", "human_requested": false}
+{"text": "不想买了 华为Mate40 Pro取消掉", "intent": "order.cancel", "human_requested": false}
+{"text": "香奈儿粉邂逅跟香奈儿5号淡香水怎么选 都是同价位", "intent": "presale.compare", "human_requested": false}
+{"text": "拯救者Y9000P别发了 我改主意了", "intent": "order.cancel", "human_requested": false}
+{"text": "颜色选错了 换个白色的", "intent": "order.modify", "human_requested": false}
+{"text": "神马时候到货 通知我下", "intent": "presale.stock", "human_requested": false}
+{"text": "纠结小米电视E65X和小米电视4A 70英寸 帮我选 叫你们客服出来", "intent": "presale.compare", "human_requested": true}
+{"text": "无线版和黑色款区别大吗", "intent": "presale.compare", "human_requested": false}
+{"text": "华为智慧屏V65i没库存了 到货通知怎么弄", "intent": "presale.stock", "human_requested": false}
+{"text": "空气炸锅有多大内存", "intent": "presale.attr", "human_requested": false}
+{"text": "帮我推荐个鼠标", "intent": "presale.recommend", "human_requested": false}
+{"text": "给我转真人", "intent": "out_of_scope", "human_requested": true}
+{"text": "REDMI Turbo4 Pro跟Redmi 10X差在哪 叫你们客服出来", "intent": "presale.compare", "human_requested": true}
+{"text": "物流轨迹四天没动 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "不想买了 H&U&W轻薄本取消掉", "intent": "order.cancel", "human_requested": false}
+{"text": "这个手机壳还有货吗呢 转人工", "intent": "presale.stock", "human_requested": true}
+{"text": "搞什么 iPhone 12的包裹压扁了 里面都磕坏了 投诉快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "小米电视E65X和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "拍错了 帮我把iPhone 16 Pro取消", "intent": "order.cancel", "human_requested": false}
+{"text": "送男朋友买什么香水好", "intent": "presale.recommend", "human_requested": false}
+{"text": "还没发货吧 帮我取消呀", "intent": "order.cancel", "human_requested": false}
+{"text": "预售商品什么时候发货", "intent": "out_of_scope", "human_requested": false}
+{"text": "HAWEIAI Book外包装全是水 泡坏了 要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "TCL 85Q6和描述不一样 少了个配件 顺便看下我另一个快递到哪了", "intent": "aftersale.apply", "human_requested": false}
+{"text": "快递太慢了我要投诉 给我转人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "拯救者Y9000P外壳翘起来了 质量问题要退", "intent": "aftersale.apply", "human_requested": false}
+{"text": "退货的电饭煲退款进度查下...", "intent": "aftersale.track", "human_requested": false}
+{"text": "查物流", "intent": "logistics.track", "human_requested": false}
+{"text": "我要退货 尺码不合适哦", "intent": "aftersale.apply", "human_requested": false}
+{"text": "什么时候到货 通知我下！！", "intent": "presale.stock", "human_requested": false}
+{"text": "退款进度帮我查下", "intent": "aftersale.track", "human_requested": false}
+{"text": "华为智慧屏V55i-J显示签收了 但我没收到 给我转人工", "intent": "logistics.track", "human_requested": true}
+{"text": "送孩子买什么笔记本好", "intent": "presale.recommend", "human_requested": false}
+{"text": "REDMI Turbo4 Pro卖多少", "intent": "presale.attr", "human_requested": false}
+{"text": "人工在吗", "intent": "out_of_scope", "human_requested": true}
+{"text": "预算一百以内 想买个彩妆 有推荐吗 人工客服", "intent": "presale.recommend", "human_requested": true}
+{"text": "500以内有什么数据线推荐呢", "intent": "presale.recommend", "human_requested": false}
+{"text": "这两款差在哪 买哪个！！", "intent": "presale.compare", "human_requested": false}
+{"text": "地址填错了 帮我改一下哈", "intent": "order.modify", "human_requested": false}
+{"text": "这个鼠标多重啊", "intent": "presale.attr", "human_requested": false}
+{"text": "HAWEIAI Book这个单子取消 我买贵了", "intent": "order.cancel", "human_requested": false}
+{"text": "退款什么时候能到账吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "服了 预算500以内 想买个香水 有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "麻烦查下我的订单！！", "intent": "order.query", "human_requested": false}
+{"text": "Redmi 10X的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "这个索芙特Z02少女红的定单帮我撤了", "intent": "order.cancel", "human_requested": false}
+{"text": "两个账号能合并吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "哈哈", "intent": "out_of_scope", "human_requested": false}
+{"text": "这两个小米12S Ultra和iPhone 12哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我看看我的订单状态呢", "intent": "order.query", "human_requested": false}
+{"text": "你们是官方旗舰店吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "无语 我想取消昨天买的耳机 给我转人工", "intent": "order.cancel", "human_requested": true}
+{"text": "华为智慧屏V55i-J怎么还在待揽收 是不是没发", "intent": "logistics.track", "human_requested": false}
+{"text": "什么破系统 HAWEIAI Book和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我退一下这个运动鞋", "intent": "aftersale.apply", "human_requested": false}
+{"text": "十月稻田长粒香大米显示签收了 但我没收到", "intent": "logistics.track", "human_requested": false}
+{"text": "和描述不一样 我要退货...", "intent": "aftersale.apply", "human_requested": false}
+{"text": "快递到前天了 一直停在转运中心", "intent": "logistics.track", "human_requested": false}
+{"text": "发票抬头能改吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "哎 iPhone 12的处理器和一个普通款差多少 叫你们客服出来", "intent": "presale.attr", "human_requested": true}
+{"text": "退款的iPhone 16 Pro审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "MateBook13的内存是多少 叫你们客服出来", "intent": "presale.attr", "human_requested": true}
+{"text": "想换个笔记本 1万以内的", "intent": "presale.recommend", "human_requested": false}
+{"text": "物流信息三天没更新了 买的是小米电视4A 70英寸 顺便看下我另一个单子到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "我想取笑昨天买的台灯", "intent": "order.cancel", "human_requested": false}
+{"text": "TCL全场9折到什么时候", "intent": "out_of_scope", "human_requested": false}
+{"text": "在吗在吗 香奈儿粉邂逅带不带原装充电器", "intent": "presale.attr", "human_requested": false}
+{"text": "换货的TCL 85Q6什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "珂曼M01醉蔷薇的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "帮我对比下有线版和Pro版", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我对比下老款和Pro版", "intent": "presale.compare", "human_requested": false}
+{"text": "我要人工客服", "intent": "out_of_scope", "human_requested": true}
+{"text": "什么破系统 帮我查下REDMI Turbo4 Pro的物流 单子一直不动", "intent": "logistics.track", "human_requested": false}
+{"text": "华为智慧屏V65i的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "REDMI Turbo4 Pro显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "颜色选错了 换个L码的呀", "intent": "order.modify", "human_requested": false}
+{"text": "小米电视E65X和TCL 85Q6的屏幕哪个大", "intent": "presale.compare", "human_requested": false}
+{"text": "售后单审核过了吗吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "索芙特Z03女王红下架了 还会上吗 人工客服", "intent": "presale.stock", "human_requested": true}
+{"text": "什么时候能补货 到了说一声哦", "intent": "presale.stock", "human_requested": false}
+{"text": "服了 老人用用的手机推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "珂曼M03赤茶的色号我不喜欢 换成另一个色号", "intent": "order.modify", "human_requested": false}
+{"text": "MateBook13显示签收了 但我没收到", "intent": "logistics.track", "human_requested": false}
+{"text": "多拍了一单 取消TCL 75Q10", "intent": "order.cancel", "human_requested": false}
+{"text": "香奈儿5号淡香水多少钱", "intent": "presale.attr", "human_requested": false}
+{"text": "改一下订单 东西换成256G", "intent": "order.modify", "human_requested": false}
+{"text": "香奈儿5号淡香水有异味 不敢用了 退货 别机器人了 转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "退货运费谁出", "intent": "out_of_scope", "human_requested": false}
+{"text": "还有库存吗", "intent": "presale.stock", "human_requested": false}
+{"text": "物流轨迹半个月没动 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "有什么鼠标推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "换货的香奈儿5号淡香水什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "小米电视E65X跟TCL 75Q10差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "催一下 想换个彩妆 500以内的 别机器人了 转人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "我的索芙特Y01复古红被送错地址了 别人签收了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "订单列表里没有我买的MateBook13 给我转人工", "intent": "order.query", "human_requested": true}
+{"text": "退款的Redmi 10X审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "vivo S20屏幕尺寸怎么样", "intent": "presale.attr", "human_requested": false}
+{"text": "改一下订单 东西换成大号", "intent": "order.modify", "human_requested": false}
+{"text": "机械键盘有问题 我要退货哦", "intent": "aftersale.apply", "human_requested": false}
+{"text": "快递员直接放门口都没通知 投诉！！", "intent": "logistics.complaint", "human_requested": false}
+{"text": "1000以内预算 买数据线有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "快递几天能到哦", "intent": "logistics.track", "human_requested": false}
+{"text": "我要投诉快递哈 我要人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "索芙特Z02少女红什么时候能送到 我这几天要出门", "intent": "logistics.track", "human_requested": false}
+{"text": "退款", "intent": "aftersale.apply", "human_requested": false}
+{"text": "孩子用 帮忙推荐个笔记本", "intent": "presale.recommend", "human_requested": false}
+{"text": "别机器人了 转人工", "intent": "out_of_scope", "human_requested": true}
+{"text": "小米12S Ultra这个订单什么状态了 直接给我转人工别废话", "intent": "order.query", "human_requested": true}
+{"text": "我前几天买的保温杯到哪一步了哈 转人工谢谢", "intent": "order.query", "human_requested": true}
+{"text": "快递破损了 我要投诉物流！！", "intent": "logistics.complaint", "human_requested": false}
+{"text": "快递太慢了我要投诉啊", "intent": "logistics.complaint", "human_requested": false}
+{"text": "这两款书包有什么区别", "intent": "presale.compare", "human_requested": false}
+{"text": "台灯有问题 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我取消刚刚那个vivo S20的订单 人工客服", "intent": "order.cancel", "human_requested": true}
+{"text": "我的积分没加上", "intent": "out_of_scope", "human_requested": false}
+{"text": "电视帮我推荐个 不玩游戏", "intent": "presale.recommend", "human_requested": false}
+{"text": "MateBook13能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "小米12S Ultra显示无货 还能买吗", "intent": "presale.stock", "human_requested": false}
+{"text": "拯救者Y9000P大概多少钱", "intent": "presale.attr", "human_requested": false}
+{"text": "这个手机还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "运动鞋买标准版还是Pro版", "intent": "presale.compare", "human_requested": false}
+{"text": "颜色选错了 换个黑色的 直接转人工吧", "intent": "order.modify", "human_requested": true}
+{"text": "我想把台灯换个42码的", "intent": "order.modify", "human_requested": false}
+{"text": "改一下订单 东西换成L码", "intent": "order.modify", "human_requested": false}
+{"text": "Redmi 10X的售后单号查一下进度 给我转人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "华为智慧屏V55i-J重复下单了 退一个 给我转人工", "intent": "order.cancel", "human_requested": true}
+{"text": "iPhone 12的机身内存是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "催一下 孩子用 帮忙推荐个笔记本 顺便问下这类有没有现货", "intent": "presale.recommend", "human_requested": false}
+{"text": "耳机续航多久", "intent": "presale.attr", "human_requested": false}
+{"text": "华为Mate40 Pro这个运行内存能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "讲个笑话", "intent": "out_of_scope", "human_requested": false}
+{"text": "拯救者Y9000P的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "气死我了 这个鼠标还有货吗...", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone代金券能叠加吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "风扇有现货吗呢 直接转人工吧", "intent": "presale.stock", "human_requested": true}
+{"text": "刚上新有什么值得买的", "intent": "presale.recommend", "human_requested": false}
+{"text": "TCL 65Q10明明写的是送货上门 结果扔快第柜", "intent": "logistics.complaint", "human_requested": false}
+{"text": "真是的 备用机 求推荐手机", "intent": "presale.recommend", "human_requested": false}
+{"text": "订单状态", "intent": "order.query", "human_requested": false}
+{"text": "我的运动鞋发货了没有", "intent": "order.query", "human_requested": false}
+{"text": "都两天了怎么还没发货", "intent": "logistics.track", "human_requested": false}
+{"text": "换货的小米电视E65X什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "iPhone 16 Pro和小米12S Ultra的屏幕哪个大", "intent": "presale.compare", "human_requested": false}
+{"text": "我想取消昨天买的运动鞋", "intent": "order.cancel", "human_requested": false}
+{"text": "买重了 想退一个Redmi 10X", "intent": "aftersale.apply", "human_requested": false}
+{"text": "TCL 75Q10说昨天送 结果今天还没影 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "第一次买彩妆 有什么入门款", "intent": "presale.recommend", "human_requested": false}
+{"text": "快递几天能到！！", "intent": "logistics.track", "human_requested": false}
+{"text": "退货运费险怎么买", "intent": "out_of_scope", "human_requested": false}
+{"text": "我的充电器订单怎么样了", "intent": "order.query", "human_requested": false}
+{"text": "支持花呗分期吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "手机什么时候能到", "intent": "logistics.track", "human_requested": false}
+{"text": "手机帮我推荐个 不玩游戏", "intent": "presale.recommend", "human_requested": false}
+{"text": "MateBook13能不能从标配换成高配 给我转人工", "intent": "order.modify", "human_requested": true}
+{"text": "帮我看看哪款手机好", "intent": "presale.recommend", "human_requested": false}
+{"text": "想入手个机械键盘 推荐下呢", "intent": "presale.recommend", "human_requested": false}
+{"text": "香奈儿5号淡香水数量拍错了 改成两个", "intent": "order.modify", "human_requested": false}
+{"text": "手机壳换个颜色", "intent": "order.modify", "human_requested": false}
+{"text": "我退的加湿器怎么样了", "intent": "aftersale.track", "human_requested": false}
+{"text": "小米12S Ultra和描述不一样 少了个配件 给我转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "快递员私自签收了 我根本没收到iPhone 12", "intent": "logistics.complaint", "human_requested": false}
+{"text": "充电器放水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "索芙特Z02少女红还有几个 我先拍", "intent": "presale.stock", "human_requested": false}
+{"text": "收货地址怎么删", "intent": "out_of_scope", "human_requested": false}
+{"text": "索芙特Y01复古红说昨天送 结果今天还没影 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "神马时候能补货 到了说一声", "intent": "presale.stock", "human_requested": false}
+{"text": "投诉 物流两天了还没到...", "intent": "logistics.complaint", "human_requested": false}
+{"text": "什么破系统 换货的iPhone 16 Pro什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "小米电视4A 70英寸带不带原装充电器", "intent": "presale.attr", "human_requested": false}
+{"text": "H&U&W轻薄本这个内存能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "REDMI Turbo4 Pro的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "手机有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "快递丢了怎么办 我要投诉...", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我要投宿快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "给我换个真人来", "intent": "out_of_scope", "human_requested": true}
+{"text": "这两个Redmi 10X和iPhone 12哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "我买的东西到哪一步了 订单里看不到", "intent": "order.query", "human_requested": false}
+{"text": "订单列表里没有我买的小米电视E65X", "intent": "order.query", "human_requested": false}
+{"text": "十月稻田长粒香大米的是否有机具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "我上周买的TCL 75Q10订单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "投诉 物流一个星期了还没到嘛", "intent": "logistics.complaint", "human_requested": false}
+{"text": "物流信息三天没更新了 买的是Redmi 10X", "intent": "logistics.track", "human_requested": false}
+{"text": "我的机械键盘发货了没有！！", "intent": "order.query", "human_requested": false}
+{"text": "Redmi 10X还没发货 直接取消", "intent": "order.cancel", "human_requested": false}
+{"text": "尺寸多大哈 别跟我说别的了转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "小米12S Ultra的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "数量买多了 帮我改成一件", "intent": "order.modify", "human_requested": false}
+{"text": "推荐个耳机", "intent": "presale.recommend", "human_requested": false}
+{"text": "上初中的侄子生日 送什么合适哈", "intent": "presale.recommend", "human_requested": false}
+{"text": "电饭煲换个颜色", "intent": "order.modify", "human_requested": false}
+{"text": "HAWEIAI Book还是拯救者Y9000P 纠结好几天了", "intent": "presale.compare", "human_requested": false}
+{"text": "查下我的售后进度啊", "intent": "aftersale.track", "human_requested": false}
+{"text": "机械键盘神马时候能到", "intent": "logistics.track", "human_requested": false}
+{"text": "退货的空气炸锅退款进度查下 我要人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "香奈儿5号淡香水断货多久了 还补不补", "intent": "presale.stock", "human_requested": false}
+{"text": "退货单怎么样了", "intent": "aftersale.track", "human_requested": false}
+{"text": "八千预算 买哪个电视合适", "intent": "presale.recommend", "human_requested": false}
+{"text": "风扇买无线版还是标准版", "intent": "presale.compare", "human_requested": false}
+{"text": "小米12S Ultra那个快第到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "早上好", "intent": "out_of_scope", "human_requested": false}
+{"text": "物流轨迹五天没动 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "有没有八千以内的电视", "intent": "presale.recommend", "human_requested": false}
+{"text": "OPPO Find X8黑色的有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "退换货政策是什么", "intent": "out_of_scope", "human_requested": false}
+{"text": "这个是正品吗 直接转人工吧", "intent": "presale.attr", "human_requested": true}
+{"text": "真是绝了 显示签收了但我没收到", "intent": "logistics.complaint", "human_requested": false}
+{"text": "服了 你们几点上班", "intent": "out_of_scope", "human_requested": false}
+{"text": "快递什么时候更新轨迹呀", "intent": "logistics.track", "human_requested": false}
+{"text": "小米电视4A 70英寸退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "我要修改订单哦", "intent": "order.modify", "human_requested": false}
+{"text": "帮我查下我最近买的订单", "intent": "order.query", "human_requested": false}
+{"text": "华为智慧屏V65i丢件了 快递公司一直不给说法", "intent": "logistics.complaint", "human_requested": false}
+{"text": "iPhone 12这个运行内存能说吗", "intent": "presale.attr", "human_requested": false}
+{"text": "把连衣裙换成白色的", "intent": "order.modify", "human_requested": false}
+{"text": "催一下 华为智慧屏V55i-J这件拍错了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "珂曼M02干玫瑰的定单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "收货地址改成公司呗", "intent": "order.modify", "human_requested": false}
+{"text": "TCL 75Q10带不带原装充电器", "intent": "presale.attr", "human_requested": false}
+{"text": "香奈儿5号淡香水这个单子取消 我买贵了", "intent": "order.cancel", "human_requested": false}
+{"text": "帮我对比下无线版和黑色款", "intent": "presale.compare", "human_requested": false}
+{"text": "H&U&W轻薄本没库存了 到货通知怎么弄", "intent": "presale.stock", "human_requested": false}
+{"text": "东西收到就是坏的 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "求推荐沙发垫 性价比高的", "intent": "presale.recommend", "human_requested": false}
+{"text": "REDMI Turbo4 Pro和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我申请退货吧", "intent": "aftersale.apply", "human_requested": false}
+{"text": "不要了 退掉", "intent": "order.cancel", "human_requested": false}
+{"text": "多拍了一单 取消华为智慧屏V55i-J", "intent": "order.cancel", "human_requested": false}
+{"text": "现在下单有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "包裹被扔坏了 要求物流给个说法...", "intent": "logistics.complaint", "human_requested": false}
+{"text": "真是的 拯救者Y9000P预售什么时候发 直接给我转人工别废话", "intent": "presale.stock", "human_requested": true}
+{"text": "退了这个订单", "intent": "order.cancel", "human_requested": false}
+{"text": "换货的华为智慧屏V55i-J什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "我要投宿快递 慢得离谱", "intent": "logistics.complaint", "human_requested": false}
+{"text": "晚安", "intent": "out_of_scope", "human_requested": false}
+{"text": "我的售后单到哪个环节了", "intent": "aftersale.track", "human_requested": false}
+{"text": "小米电视4A 70英寸丢件了 快递公司一直不给说法", "intent": "logistics.complaint", "human_requested": false}
+{"text": "哎 珂曼M03赤茶产地怎么样", "intent": "presale.attr", "human_requested": false}
+{"text": "我要退货哈 另外问下我买的那个什么时候能到", "intent": "aftersale.apply", "human_requested": false}
+{"text": "人工客服都下班了吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "搞什么 这两个TCL 85Q6和小米电视E65X哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "华为Mate40 Pro还有几个 我先拍", "intent": "presale.stock", "human_requested": false}
+{"text": "这个沙发垫多少钱", "intent": "presale.attr", "human_requested": false}
+{"text": "这两个香奈儿粉邂逅和香奈儿5号淡香水哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "纠结香奈儿粉邂逅和香奈儿5号淡香水 帮我选", "intent": "presale.compare", "human_requested": false}
+{"text": "这两款沙发垫有什么区别呗 直接转人工吧", "intent": "presale.compare", "human_requested": true}
+{"text": "满499减100的门槛含运费吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "我真是服了 我最近的订单怎么样了哦", "intent": "order.query", "human_requested": false}
+{"text": "这个蓝牙耳机多少钱", "intent": "presale.attr", "human_requested": false}
+{"text": "叫人工来", "intent": "out_of_scope", "human_requested": true}
+{"text": "我的连衣裙发货了没有", "intent": "order.query", "human_requested": false}
+{"text": "都四天了怎么还没发货吧", "intent": "logistics.track", "human_requested": false}
+{"text": "查下我最近的订单状态", "intent": "order.query", "human_requested": false}
+{"text": "都三天了怎么还没发货", "intent": "logistics.track", "human_requested": false}
+{"text": "搞什么 索芙特Y01复古红显示无货 还能买吗", "intent": "presale.stock", "human_requested": false}
+{"text": "无语 小米12S Ultra从上周前就在路上了 一直没消息", "intent": "logistics.track", "human_requested": false}
+{"text": "你能干什么", "intent": "out_of_scope", "human_requested": false}
+{"text": "拍错了 帮我把vivo S20取消", "intent": "order.cancel", "human_requested": false}
+{"text": "催一下发火", "intent": "logistics.track", "human_requested": false}
+{"text": "收不到验证码", "intent": "out_of_scope", "human_requested": false}
+{"text": "在吗在吗 Redmi 10X的像素是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "索芙特Z02少女红有异味 不敢用了 退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "多拍了一单 取消OPPO Find X8", "intent": "order.cancel", "human_requested": false}
+{"text": "看下我的包裹到哪了吧", "intent": "logistics.track", "human_requested": false}
+{"text": "快递员放驿站都不打电话吧", "intent": "logistics.complaint", "human_requested": false}
+{"text": "把连衣裙换成中杯的", "intent": "order.modify", "human_requested": false}
+{"text": "退款的H&U&W轻薄本审核通过了吗 转人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "颜色选错了 换个大号的哦 转人工", "intent": "order.modify", "human_requested": true}
+{"text": "服了 有没有1万以内的电视", "intent": "presale.recommend", "human_requested": false}
+{"text": "快递员私自签收了 我根本没收到Redmi 10X", "intent": "logistics.complaint", "human_requested": false}
+{"text": "帮我推荐个鼠标呢", "intent": "presale.recommend", "human_requested": false}
+{"text": "看下我买的东西到哪了呀", "intent": "order.query", "human_requested": false}
+{"text": "这个华为智慧屏V55i-J的定单帮我撤了", "intent": "order.cancel", "human_requested": false}
+{"text": "受后一直显示买家已发活 商家没确认", "intent": "aftersale.track", "human_requested": false}
+{"text": "加湿器和图片差太多了 我要退货嘛", "intent": "aftersale.apply", "human_requested": false}
+{"text": "iPhone 12的处理器和一个普通款差多少 别机器人了 转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "售后处理得怎么样了", "intent": "aftersale.track", "human_requested": false}
+{"text": "想问下HAWEIAI Book的内存", "intent": "presale.attr", "human_requested": false}
+{"text": "空气炸锅和图片差太多了 我要退货 给我转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "珂曼M01醉蔷薇丢件了 快递公司一直不给说法 转接真人", "intent": "logistics.complaint", "human_requested": true}
+{"text": "拯救者Y9000P和MateBook13续航差多少", "intent": "presale.compare", "human_requested": false}
+{"text": "你们的退货规则说下！！", "intent": "out_of_scope", "human_requested": false}
+{"text": "多重", "intent": "presale.attr", "human_requested": false}
+{"text": "Redmi 10X那个快递到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "求推荐沙发垫 性价比高的呗", "intent": "presale.recommend", "human_requested": false}
+{"text": "我想改下规格呀", "intent": "order.modify", "human_requested": false}
+{"text": "在吗在吗 想换个笔记本 1万以内的", "intent": "presale.recommend", "human_requested": false}
+{"text": "蓝牙音箱充电要多久 别跟我说别的了转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "这个台灯是官方正品吗", "intent": "presale.attr", "human_requested": false}
+{"text": "气死我了 我退的数据线怎么样了", "intent": "aftersale.track", "human_requested": false}
+{"text": "TCL 65Q10比华为智慧屏V55i-J贵在哪 转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "算了 不要了 帮我取消订单", "intent": "order.cancel", "human_requested": false}
+{"text": "订单备注能加吗 帮我写放门口", "intent": "order.modify", "human_requested": false}
+{"text": "小米电视E65X数量拍错了 改成两个", "intent": "order.modify", "human_requested": false}
+{"text": "转接人工", "intent": "out_of_scope", "human_requested": true}
+{"text": "小米12S Ultra退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "我要退货 尺码不合适", "intent": "aftersale.apply", "human_requested": false}
+{"text": "催一下 有没有500以内的彩妆", "intent": "presale.recommend", "human_requested": false}
+{"text": "帮我看看订单到哪了...", "intent": "order.query", "human_requested": false}
+{"text": "MateBook13不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "电饭煲什么时候能到", "intent": "logistics.track", "human_requested": false}
+{"text": "送老师买什么好", "intent": "presale.recommend", "human_requested": false}
+{"text": "申请退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "真是绝了 我要投诉派件员 态度太差了哈", "intent": "logistics.complaint", "human_requested": false}
+{"text": "好家伙 退款什么时候能到账呀", "intent": "aftersale.track", "human_requested": false}
+{"text": "送女朋友买什么香水好", "intent": "presale.recommend", "human_requested": false}
+{"text": "我前几天买的蓝牙耳机到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "真是绝了 看下我的售后处理得怎么样了 我要人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "iPhone 12说昨天送 结果今天还没影 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "手机我不要了 取消了吧！！", "intent": "order.cancel", "human_requested": false}
+{"text": "我要退款", "intent": "aftersale.apply", "human_requested": false}
+{"text": "预算1500左右 想买个手机 有推荐吗", "intent": "presale.recommend", "human_requested": false}
+{"text": "华为智慧屏V65i的电视类型具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "这个保温杯白色的还有吗！！", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone 16 Pro显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "我的退款到哪一步了！！ 我要人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "大促期间售后时效会延长吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "人工", "intent": "out_of_scope", "human_requested": true}
+{"text": "积分怎么兑换", "intent": "out_of_scope", "human_requested": false}
+{"text": "我下错单了 取消一下", "intent": "order.cancel", "human_requested": false}
+{"text": "求推荐充电器 性价比高的嘛", "intent": "presale.recommend", "human_requested": false}
+{"text": "华为智慧屏V65i带不带原装充电器 转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "我要投诉你们快递员嘛", "intent": "logistics.complaint", "human_requested": false}
+{"text": "你好 请问是客服吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "香奈儿粉邂逅跟香奈儿5号淡香水差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "拜托 这两款手机壳推荐哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "香奈儿粉邂逅的售后单号查一下进度 直接给我转人工别废话", "intent": "aftersale.track", "human_requested": true}
+{"text": "签收后多久内可以退", "intent": "out_of_scope", "human_requested": false}
+{"text": "这个L码的什么时候有货哈", "intent": "presale.stock", "human_requested": false}
+{"text": "搞什么 TCL 65Q10屏幕有划痕 全新未拆能换吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "拜托 这个怎么弄 给我转人工", "intent": "out_of_scope", "human_requested": true}
+{"text": "这两款加湿器推荐哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "这个保温杯多少钱", "intent": "presale.attr", "human_requested": false}
+{"text": "你们支持以旧换新吗啊", "intent": "out_of_scope", "human_requested": false}
+{"text": "服了 500以内预算 买哪个香水合适", "intent": "presale.recommend", "human_requested": false}
+{"text": "求推荐蓝牙耳机 性价比高的", "intent": "presale.recommend", "human_requested": false}
+{"text": "Redmi 10X别发了 我改主意了 另外问下另一单什么时候发货", "intent": "order.cancel", "human_requested": false}
+{"text": "换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "物流信息三天没更新了 买的是十月稻田长粒香大米", "intent": "logistics.track", "human_requested": false}
+{"text": "快递破损了 我要投诉物流嘛", "intent": "logistics.complaint", "human_requested": false}
+{"text": "什么破系统 金沙河挂面这件拍错了 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "气死我了 尺寸多大", "intent": "presale.attr", "human_requested": false}
+{"text": "看下订单处理到哪了呗", "intent": "order.query", "human_requested": false}
+{"text": "Redmi 10X这件有瑕疵 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "颜色选错了 换个中杯的", "intent": "order.modify", "human_requested": false}
+{"text": "看下我的售后处理得怎么样了吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "拯救者Y9000P的显卡和一个普通款差多少", "intent": "presale.attr", "human_requested": false}
+{"text": "金沙河挂面显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "耳机用十天就坏了 要求退货 另外还有个单子也看下到哪了", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这个iPhone 12的订单帮我撤了", "intent": "order.cancel", "human_requested": false}
+{"text": "在吗在吗 珂曼M01醉蔷薇下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "物流公司把我的件搞丢了 投诉啊", "intent": "logistics.complaint", "human_requested": false}
+{"text": "退货的手机退款进度查下呢", "intent": "aftersale.track", "human_requested": false}
+{"text": "MateBook13跟拯救者Y9000P怎么选 都是同价位", "intent": "presale.compare", "human_requested": false}
+{"text": "小米12S Ultra的包裹在分拣中心停了四天 必须投诉 转接真人", "intent": "logistics.complaint", "human_requested": true}
+{"text": "黑色的还有库存吗吧", "intent": "presale.stock", "human_requested": false}
+{"text": "小米电视E65X那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "珂曼M01醉蔷薇的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "华为智慧屏V55i-J的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "连衣裙我不要了 取消了吧", "intent": "order.cancel", "human_requested": false}
+{"text": "看下我的售后处理得怎么样了呀 我要人工", "intent": "aftersale.track", "human_requested": true}
+{"text": "拯救者Y9000P下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "能不能聊会儿", "intent": "out_of_scope", "human_requested": false}
+{"text": "香奈儿5号淡香水明明写的是送货上门 结果扔快递柜 直接给我转人工别废话", "intent": "logistics.complaint", "human_requested": true}
+{"text": "想买个机械键盘给上初中的侄子 有推荐吗 另外这种的一般什么价位", "intent": "presale.recommend", "human_requested": false}
+{"text": "服了 预算一千以内 想买个香水 有推荐吗 顺便问下这类有没有现货", "intent": "presale.recommend", "human_requested": false}
+{"text": "纠结无线版和新款 帮我选下", "intent": "presale.compare", "human_requested": false}
+{"text": "收货地址改成公司吧", "intent": "order.modify", "human_requested": false}
+{"text": "退宽的小米电视E65X审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "帮我退了这个钉单 转人工谢谢", "intent": "order.cancel", "human_requested": true}
+{"text": "催一下 OPPO Find X8的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "我要投诉派件员 态度太差了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "空气炸锅买Pro版还是白色款", "intent": "presale.compare", "human_requested": false}
+{"text": "Redmi 10X和iPhone 12的屏幕哪个大", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我取消这个订单哦 转人工谢谢", "intent": "order.cancel", "human_requested": true}
+{"text": "真是的 HAWEIAI Book这个单子取消 我买贵了", "intent": "order.cancel", "human_requested": false}
+{"text": "订单列表里没有我买的拯救者Y9000P", "intent": "order.query", "human_requested": false}
+{"text": "物流公司把我的件搞丢了 投宿", "intent": "logistics.complaint", "human_requested": false}
+{"text": "第一次买手机 有什么入门款", "intent": "presale.recommend", "human_requested": false}
+{"text": "台灯保质期多久 别跟我说别的了转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "想入手个保温杯 推荐下", "intent": "presale.recommend", "human_requested": false}
+{"text": "快递破损了 我要投诉物流", "intent": "logistics.complaint", "human_requested": false}
+{"text": "华为Mate40 Pro跟iPhone 12差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "我下的单处理肿么样了", "intent": "order.query", "human_requested": false}
+{"text": "珂曼M02干玫瑰预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "实名信息填错了能改吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "iPhone 12还有几个 我先拍 转人工", "intent": "presale.stock", "human_requested": true}
+{"text": "我退的蓝牙音箱怎么样了呢", "intent": "aftersale.track", "human_requested": false}
+{"text": "老款和标准版哪个好吧", "intent": "presale.compare", "human_requested": false}
+{"text": "有没有2000以内的手机", "intent": "presale.recommend", "human_requested": false}
+{"text": "哎 送人 求推荐香水", "intent": "presale.recommend", "human_requested": false}
+{"text": "手机续航多久", "intent": "presale.attr", "human_requested": false}
+{"text": "金沙河挂面发货了吗 一直显示待发货", "intent": "logistics.track", "human_requested": false}
+{"text": "你们七天无理由退货怎么退哦", "intent": "out_of_scope", "human_requested": false}
+{"text": "我真是服了 东西收到就是坏的 我要退货呀", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我想取消昨天买的数据线", "intent": "order.cancel", "human_requested": false}
+{"text": "左边没生意了 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "自己用 帮忙推荐个笔记本 转接真人", "intent": "presale.recommend", "human_requested": true}
+{"text": "这个订单我不要了 取消吧呀", "intent": "order.cancel", "human_requested": false}
+{"text": "帮我看看订单到哪了！！", "intent": "order.query", "human_requested": false}
+{"text": "小米12S Ultra还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "Redmi 10X显示已完成 但我没收到货", "intent": "order.query", "human_requested": false}
+{"text": "耳机防水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "退货单怎么样了哈", "intent": "aftersale.track", "human_requested": false}
+{"text": "vivo S20什么时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "我退的蓝牙耳机怎么样了", "intent": "aftersale.track", "human_requested": false}
+{"text": "帮我查下订单吧", "intent": "order.query", "human_requested": false}
+{"text": "OPPO Find X8和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这个怎么弄", "intent": "out_of_scope", "human_requested": false}
+{"text": "我的退款到哪一步了", "intent": "aftersale.track", "human_requested": false}
+{"text": "华为智慧屏V65i发货了吗 一直显示待发货", "intent": "logistics.track", "human_requested": false}
+{"text": "发票能开个人抬头吗...", "intent": "out_of_scope", "human_requested": false}
+{"text": "怎么还没发货呗 另外帮我查下我的订单状态", "intent": "logistics.track", "human_requested": false}
+{"text": "这个用着过敏 要求退货退款啊", "intent": "aftersale.apply", "human_requested": false}
+{"text": "十月稻田长粒香大米预售什么时候发 叫你们客服出来", "intent": "presale.stock", "human_requested": true}
+{"text": "标准版和老款哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "颜色选错了 换个L码的", "intent": "order.modify", "human_requested": false}
+{"text": "我上周买的Redmi 10X 物流还有动静吗", "intent": "logistics.track", "human_requested": false}
+{"text": "华为Mate40 Pro的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "H&U&W轻薄本什么时候能送到 我这几天要出门", "intent": "logistics.track", "human_requested": false}
+{"text": "iPhone 12有几个颜色可选", "intent": "presale.attr", "human_requested": false}
+{"text": "1000以内预算 买哪个手机合适", "intent": "presale.recommend", "human_requested": false}
+{"text": "REDMI Turbo4 Pro的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "MateBook13跟HAWEIAI Book差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "转人工谢谢", "intent": "out_of_scope", "human_requested": true}
+{"text": "明天有活动吗 有什么优惠预告 我要人工", "intent": "out_of_scope", "human_requested": true}
+{"text": "我真是服了 我的快递到哪了哈", "intent": "logistics.track", "human_requested": false}
+{"text": "服了 TCL 75Q10那个快递到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "下单下错了 取消掉嘛", "intent": "order.cancel", "human_requested": false}
+{"text": "在吗在吗 把小米电视E65X的颜色换成黑色", "intent": "order.modify", "human_requested": false}
+{"text": "蓝牙耳机有问题 我要退货嘛 转人工谢谢", "intent": "aftersale.apply", "human_requested": true}
+{"text": "尺寸多大", "intent": "presale.attr", "human_requested": false}
+{"text": "无语 我拍错型号了 能换小米12S Ultra的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我推荐个电饭煲", "intent": "presale.recommend", "human_requested": false}
+{"text": "修改收货地址", "intent": "order.modify", "human_requested": false}
+{"text": "嗯", "intent": "out_of_scope", "human_requested": false}
+{"text": "看下订单处理到哪了嘛", "intent": "order.query", "human_requested": false}
+{"text": "查下我的耳机物流到哪一步了", "intent": "logistics.track", "human_requested": false}
+{"text": "这个风扇多重啊...", "intent": "presale.attr", "human_requested": false}
+{"text": "索芙特Y01复古红这个订单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "服了 有没有适合健身的运动鞋呗 别跟我说别的了转人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "珂曼M01醉蔷薇的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "下单下错了 取消掉呀", "intent": "order.cancel", "human_requested": false}
+{"text": "iPhone 12的订单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "香奈儿粉邂逅退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "索芙特Y01复古红的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "怎么换绑手机号", "intent": "out_of_scope", "human_requested": false}
+{"text": "把华为智慧屏V55i-J的颜色换成黑色", "intent": "order.modify", "human_requested": false}
+{"text": "新款和Pro版哪个好嘛", "intent": "presale.compare", "human_requested": false}
+{"text": "华为智慧屏V65i能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "我想看下历史订单 怎么查", "intent": "order.query", "human_requested": false}
+{"text": "想换个手机 七千的", "intent": "presale.recommend", "human_requested": false}
+{"text": "你们多久能送达 一般", "intent": "out_of_scope", "human_requested": false}
+{"text": "怎么改绑手机号", "intent": "out_of_scope", "human_requested": false}
+{"text": "什么鬼 退款到账了吗吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "加湿器和图片差太多了 我要退货啊", "intent": "aftersale.apply", "human_requested": false}
+{"text": "在吗在吗 小米电视E65X预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "无语 珂曼M01醉蔷薇那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "服了 iPhone 12这件拍错了 帮我走退货 转接真人", "intent": "aftersale.apply", "human_requested": true}
+{"text": "降价了能补差价吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "物流信息三天没更新了 买的是拯救者Y9000P 转人工", "intent": "logistics.track", "human_requested": true}
+{"text": "求推荐手机壳 性价比高的嘛", "intent": "presale.recommend", "human_requested": false}
+{"text": "加湿器和图片差太多了 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我要退货 钱退给我", "intent": "aftersale.apply", "human_requested": false}
+{"text": "小米12S Ultra的规格我想换", "intent": "order.modify", "human_requested": false}
+{"text": "H&U&W轻薄本这个处理器能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "十月稻田长粒香大米的包裹压扁了 里面都磕坏了 投诉快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我要投诉派件员 态度太差了...", "intent": "logistics.complaint", "human_requested": false}
+{"text": "发货了吗 帮忙看下啊", "intent": "logistics.track", "human_requested": false}
+{"text": "买空气炸锅有神马推荐的", "intent": "presale.recommend", "human_requested": false}
+{"text": "Redmi 10X显示无货 还能买吗", "intent": "presale.stock", "human_requested": false}
+{"text": "真是的 帮我取消刚刚那个Redmi 10X的订单", "intent": "order.cancel", "human_requested": false}
+{"text": "真是绝了 我要退款", "intent": "aftersale.apply", "human_requested": false}
+{"text": "OPPO Find X8还是REDMI Turbo4 Pro 纠结好几天了", "intent": "presale.compare", "human_requested": false}
+{"text": "学生党买什么蓝牙耳机好", "intent": "presale.recommend", "human_requested": false}
+{"text": "这个空气炸锅大号的还有吗哦", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone 16 Pro不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "H&U&W轻薄本别发了 我改主意了", "intent": "order.cancel", "human_requested": false}
+{"text": "小米电视4A 70英寸外壳翘起来了 质量问题要退", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我的售后单到哪个环节了呗", "intent": "aftersale.track", "human_requested": false}
+{"text": "发票能开专票吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "你们运费怎么算的呗", "intent": "out_of_scope", "human_requested": false}
+{"text": "手机壳防水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "华为Mate40 Pro的订单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "拯救者Y9000P不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "台灯充电要多久嘛", "intent": "presale.attr", "human_requested": false}
+{"text": "想问下TCL 85Q6的观看距离", "intent": "presale.attr", "human_requested": false}
+{"text": "华为智慧屏V65i跟TCL 75Q10差在哪", "intent": "presale.compare", "human_requested": false}
+{"text": "分期免息怎么申请", "intent": "out_of_scope", "human_requested": false}
+{"text": "快递员把小米电视4A 70英寸扔门口就走了 电话都不打 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "学生有优惠吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "快递员把华为智慧屏V65i扔门口就走了 电话都不打 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "学生党买什么保温杯好吧", "intent": "presale.recommend", "human_requested": false}
+{"text": "下单的时候低址选错了 改一下", "intent": "order.modify", "human_requested": false}
+{"text": "这个用着过敏 要求退货退款嘛", "intent": "aftersale.apply", "human_requested": false}
+{"text": "发货了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "把台灯换成大号的", "intent": "order.modify", "human_requested": false}
+{"text": "金沙河挂面还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "和描述不一样 我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "查下订单", "intent": "order.query", "human_requested": false}
+{"text": "HAWEIAI Book没库存了 到货通知怎么弄", "intent": "presale.stock", "human_requested": false}
+{"text": "这两款机械键盘有神马区别 别跟我说别的了转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "真是绝了 女朋友生日 送什么合适哈 顺便问下这类的一般什么材质", "intent": "presale.recommend", "human_requested": false}
+{"text": "客厅看剧 求推荐电视", "intent": "presale.recommend", "human_requested": false}
+{"text": "送人用的彩妆推荐一下 给我转人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "拯救者Y9000P跟H&U&W轻薄本怎么选 都是同价位", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我退了这个订单", "intent": "order.cancel", "human_requested": false}
+{"text": "机械键盘买老款还是标准版", "intent": "presale.compare", "human_requested": false}
+{"text": "电饭煲续航多久", "intent": "presale.attr", "human_requested": false}
+{"text": "REDMI Turbo4 Pro外壳翘起来了 质量问题要退", "intent": "aftersale.apply", "human_requested": false}
+{"text": "讲个故事", "intent": "out_of_scope", "human_requested": false}
+{"text": "帮我查下香奈儿5号淡香水的物流 单子一直不动", "intent": "logistics.track", "human_requested": false}
+{"text": "价保怎么申请", "intent": "out_of_scope", "human_requested": false}
+{"text": "这个空气炸锅多重啊 我要人工", "intent": "presale.attr", "human_requested": true}
+{"text": "快递太慢了我要投诉呀", "intent": "logistics.complaint", "human_requested": false}
+{"text": "真是绝了 白色款对比黑色款 哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "香奈儿5号淡香水的包裹在分拣中心停了四天 必须投诉 叫你们客服出来", "intent": "logistics.complaint", "human_requested": true}
+{"text": "我的快递到哪了哦", "intent": "logistics.track", "human_requested": false}
+{"text": "有没有3000以内的手机", "intent": "presale.recommend", "human_requested": false}
+{"text": "珂曼M03赤茶的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "拆封了还能七天无理由吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "包裹被扔坏了 要求物流给个说法呗 转人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "索芙特Z02少女红明明写的是送货上门 结果扔快递柜", "intent": "logistics.complaint", "human_requested": false}
+{"text": "投诉快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "拍错了 帮我把华为Mate40 Pro取消", "intent": "order.cancel", "human_requested": false}
+{"text": "什么时候到货 通知我下吧", "intent": "presale.stock", "human_requested": false}
+{"text": "催一下发货呗", "intent": "logistics.track", "human_requested": false}
+{"text": "我拍错型号了 能换MateBook13的另一款吗 别机器人了 转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "快递员直接放门口都没通知 投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "我上周买的拯救者Y9000P订单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "纠结索芙特Z02少女红和索芙特Z03女王红 帮我选", "intent": "presale.compare", "human_requested": false}
+{"text": "一百以内预算 买哪个彩妆合适 另外这种的一般什么价位", "intent": "presale.recommend", "human_requested": false}
+{"text": "今天天气怎么样 转人工谢谢", "intent": "out_of_scope", "human_requested": true}
+{"text": "黑色的还有库存吗！！", "intent": "presale.stock", "human_requested": false}
+{"text": "会员有什么权益", "intent": "out_of_scope", "human_requested": false}
+{"text": "MateBook13用了两天就不行了 要求换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我买的REDMI Turbo4 Pro怎么还没到 都十来天了", "intent": "logistics.track", "human_requested": false}
+{"text": "纠结HAWEIAI Book和拯救者Y9000P 帮我选", "intent": "presale.compare", "human_requested": false}
+{"text": "小米电视E65X怎么还在待揽收 是不是没发", "intent": "logistics.track", "human_requested": false}
+{"text": "金沙河挂面卖多少 给我转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "无语 这两款台灯推荐哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我查下订单 我要人工", "intent": "order.query", "human_requested": true}
+{"text": "这个XL码的什么时候有货 别跟我说别的了转人工", "intent": "presale.stock", "human_requested": true}
+{"text": "订单列表里没有我买的索芙特Y01复古红", "intent": "order.query", "human_requested": false}
+{"text": "物流信息怎么一直不更新", "intent": "logistics.track", "human_requested": false}
+{"text": "我的手机发了吗 我要人工", "intent": "logistics.track", "human_requested": true}
+{"text": "把iPhone 16 Pro的颜色换成黑色 直接给我转人工别废话", "intent": "order.modify", "human_requested": true}
+{"text": "保温杯有现货吗哈", "intent": "presale.stock", "human_requested": false}
+{"text": "索芙特Z03女王红退回去了 钱什么时候到账 顺便问下换货的什么时候寄", "intent": "aftersale.track", "human_requested": false}
+{"text": "手机壳用四天就坏了 要求退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "把小米电视E65X的颜色换成黑色", "intent": "order.modify", "human_requested": false}
+{"text": "台灯什么时候能补上呢", "intent": "presale.stock", "human_requested": false}
+{"text": "有没有5000以内的手机", "intent": "presale.recommend", "human_requested": false}
+{"text": "上大学的弟弟用 帮忙推荐个手机", "intent": "presale.recommend", "human_requested": false}
+{"text": "什么破系统 HAWEIAI Book没库存了 到货通知怎么弄", "intent": "presale.stock", "human_requested": false}
+{"text": "买连衣裙有什么推荐的", "intent": "presale.recommend", "human_requested": false}
+{"text": "Redmi 10X从一个星期前就在路上了 一直没消息 顺便看下我另一个单子到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "珂曼M03赤茶显示签收了 但我没收到", "intent": "logistics.track", "human_requested": false}
+{"text": "这个蓝牙音箱还有货吗吧", "intent": "presale.stock", "human_requested": false}
+{"text": "十月稻田长粒香大米下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone 12从一个星期前就在路上了 一直没消息 人工客服", "intent": "logistics.track", "human_requested": true}
+{"text": "质量有问题 我要退货退款", "intent": "aftersale.apply", "human_requested": false}
+{"text": "数据线买了三天了怎么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "十月稻田长粒香大米说昨天送 结果今天还没影 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "这两款收集推荐哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "我前几天买的台灯到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "香奈儿粉邂逅带不带原装充电器", "intent": "presale.attr", "human_requested": false}
+{"text": "这个蓝牙音箱多重啊啊", "intent": "presale.attr", "human_requested": false}
+{"text": "店里还有这个吗呗", "intent": "presale.stock", "human_requested": false}
+{"text": "我的退货你们收到没 处理到哪了", "intent": "aftersale.track", "human_requested": false}
+{"text": "退款的华为智慧屏V65i审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "我上周买的索芙特Y01复古红订单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "黑色款和Pro版哪个好吧", "intent": "presale.compare", "human_requested": false}
+{"text": "Redmi 10X的退款到账要几天", "intent": "aftersale.track", "human_requested": false}
+{"text": "订单备注能加吗 写放门口 给我转人工", "intent": "order.modify", "human_requested": true}
+{"text": "我买的MateBook13怎么还没到 都前天了", "intent": "logistics.track", "human_requested": false}
+{"text": "订单列表里没有我买的iPhone 16 Pro 别机器人了 转人工", "intent": "order.query", "human_requested": true}
+{"text": "赠品什么时候发哈", "intent": "out_of_scope", "human_requested": false}
+{"text": "十月稻田长粒香大米数量拍错了 改成两个", "intent": "order.modify", "human_requested": false}
+{"text": "把拯救者Y9000P的颜色换成黑色", "intent": "order.modify", "human_requested": false}
+{"text": "不想要了 退了吧 还没发货呀 我要人工", "intent": "order.cancel", "human_requested": true}
+{"text": "Pro版和无线版哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "小米12S Ultra收到就是坏的 我要退货退款 另外问下退款大概几天到账", "intent": "aftersale.apply", "human_requested": false}
+{"text": "这个订单我不要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "帮我对比下新款和有线版嘛", "intent": "presale.compare", "human_requested": false}
+{"text": "手机壳防水等级是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "珂曼M03赤茶有异味 不敢用了 退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "都五天了怎么还没发货 转人工", "intent": "logistics.track", "human_requested": true}
+{"text": "台灯有问题 我要退货呀", "intent": "aftersale.apply", "human_requested": false}
+{"text": "看下我的包裹到哪了... 转人工", "intent": "logistics.track", "human_requested": true}
+{"text": "售后单审核过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "我心情不好", "intent": "out_of_scope", "human_requested": false}
+{"text": "满多少包邮吧", "intent": "out_of_scope", "human_requested": false}
+{"text": "珂曼M02干玫瑰什么时候能送到 我这几天要出门", "intent": "logistics.track", "human_requested": false}
+{"text": "这个洗面奶多重啊", "intent": "presale.attr", "human_requested": false}
+{"text": "华为Mate40 Pro的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "有没有适合通勤的充电器", "intent": "presale.recommend", "human_requested": false}
+{"text": "拯救者Y9000P的订单编号能发我一下吗", "intent": "order.query", "human_requested": false}
+{"text": "你会说英语吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "Redmi 10X和iPhone 12买哪个划算", "intent": "presale.compare", "human_requested": false}
+{"text": "Redmi 10X出库了没 等得有点急", "intent": "logistics.track", "human_requested": false}
+{"text": "真是的 这两个索芙特Z02少女红和珂曼M01醉蔷薇哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "珂曼M01醉蔷薇的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "退货的蓝牙音箱退款进度查下", "intent": "aftersale.track", "human_requested": false}
+{"text": "连衣裙买了三天了怎么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "催一下发货哦", "intent": "logistics.track", "human_requested": false}
+{"text": "第一次买笔记本 有什么入门款", "intent": "presale.recommend", "human_requested": false}
+{"text": "我要取消订单", "intent": "order.cancel", "human_requested": false}
+{"text": "充电器买了半个月了怎么还没到", "intent": "logistics.track", "human_requested": false}
+{"text": "新款和白色款区别大吗呀", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我推荐个适合通勤的充电器！！", "intent": "presale.recommend", "human_requested": false}
+{"text": "小米12S Ultra还没发货 直接取消", "intent": "order.cancel", "human_requested": false}
+{"text": "我想取消昨天买的风扇哦 我要人工", "intent": "order.cancel", "human_requested": true}
+{"text": "退货物流显示签收了 怎么还没退款", "intent": "aftersale.track", "human_requested": false}
+{"text": "拍错了 帮我把珂曼M01醉蔷薇取消 叫你们客服出来", "intent": "order.cancel", "human_requested": true}
+{"text": "急死了 H&U&W轻薄本没库存了 到货通知怎么弄", "intent": "presale.stock", "human_requested": false}
+{"text": "我想取消昨天买的耳机", "intent": "order.cancel", "human_requested": false}
+{"text": "快递不打电话不敲门 直接放门口了", "intent": "logistics.complaint", "human_requested": false}
+{"text": "这两款洗面奶推荐哪个哦", "intent": "presale.compare", "human_requested": false}
+{"text": "这两款收集有神马区别", "intent": "presale.compare", "human_requested": false}
+{"text": "OPPO Find X8这个运行内存能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "屏幕多大的嘛", "intent": "presale.attr", "human_requested": false}
+{"text": "发货没", "intent": "logistics.track", "human_requested": false}
+{"text": "订单列表里没有我买的小米12S Ultra", "intent": "order.query", "human_requested": false}
+{"text": "麻烦帮我修改收货地址！！", "intent": "order.modify", "human_requested": false}
+{"text": "这个书包黑色的还有吗", "intent": "presale.stock", "human_requested": false}
+{"text": "帮我对比下新款和黑色款", "intent": "presale.compare", "human_requested": false}
+{"text": "在吗在吗 把iPhone 16 Pro的颜色换成黑色", "intent": "order.modify", "human_requested": false}
+{"text": "查下我的售后进度哈 直接转人工吧", "intent": "aftersale.track", "human_requested": true}
+{"text": "数据线防水等级是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "我前几天买的连衣裙到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "小米12S Ultra别发了 我改主意了", "intent": "order.cancel", "human_requested": false}
+{"text": "我的台灯发了吗", "intent": "logistics.track", "human_requested": false}
+{"text": "无语 帮我推荐个手机壳哦", "intent": "presale.recommend", "human_requested": false}
+{"text": "真是的 索芙特Z03女王红退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "华为智慧屏V65i什么时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "同城三天没到 我要投诉这个快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "TCL 75Q10的收货地此改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "蓝牙音箱保质期多久呢", "intent": "presale.attr", "human_requested": false}
+{"text": "换货的香奈儿粉邂逅什么时候寄出来 另外我那单退货的件到哪了", "intent": "aftersale.track", "human_requested": false}
+{"text": "这个用着过敏 要求退货退款 另外还有个单子也看下到哪了", "intent": "aftersale.apply", "human_requested": false}
+{"text": "改一下订单 东西换成黑色嘛", "intent": "order.modify", "human_requested": false}
+{"text": "包裹破了个大洞 快第公司说不管", "intent": "logistics.complaint", "human_requested": false}
+{"text": "这个鼠标现在有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "华为智慧屏V65i的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "手机号不用了怎么改", "intent": "out_of_scope", "human_requested": false}
+{"text": "我要投诉快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "Redmi 10X没库存了 到货通知怎么弄", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone 12别发了 我改主意了", "intent": "order.cancel", "human_requested": false}
+{"text": "iPhone 12机身内存怎么样", "intent": "presale.attr", "human_requested": false}
+{"text": "机械键盘什么时候能补上啊", "intent": "presale.stock", "human_requested": false}
+{"text": "我下的单处理怎么样了嘛 直接转人工吧", "intent": "order.query", "human_requested": true}
+{"text": "白色款和有线版哪个好", "intent": "presale.compare", "human_requested": false}
+{"text": "Redmi 10X这个订单什么状态了 给我转人工", "intent": "order.query", "human_requested": true}
+{"text": "十月稻田长粒香大米退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "我拍错型号了 能换小米12S Ultra的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "取消了吧 还没发货呀", "intent": "order.cancel", "human_requested": false}
+{"text": "我的退款到哪一步了呗", "intent": "aftersale.track", "human_requested": false}
+{"text": "我的风扇发货了没有", "intent": "order.query", "human_requested": false}
+{"text": "小米12S Ultra从上周前就在路上了 一直没消息", "intent": "logistics.track", "human_requested": false}
+{"text": "洗面奶防水吗哦", "intent": "presale.attr", "human_requested": false}
+{"text": "我拍错型号了 能换Redmi 10X的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "拯救者Y9000P显示签收了 但我没收到", "intent": "logistics.track", "human_requested": false}
+{"text": "查一下我的订单进度哈", "intent": "order.query", "human_requested": false}
+{"text": "这两个选哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "快递一直放驿站不送 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "帮我看看小米12S Ultra这笔单子是不是已支付", "intent": "order.query", "human_requested": false}
+{"text": "快递太慢了我要投诉...", "intent": "logistics.complaint", "human_requested": false}
+{"text": "OPPO Find X8显示已完成 但我没收到货 给我转人工", "intent": "order.query", "human_requested": true}
+{"text": "取消了吧 还没发货", "intent": "order.cancel", "human_requested": false}
+{"text": "我退的耳机怎么样了", "intent": "aftersale.track", "human_requested": false}
+{"text": "索芙特Y01复古红显示签收了 但我没收到", "intent": "logistics.track", "human_requested": false}
+{"text": "改订单 东西换成256G", "intent": "order.modify", "human_requested": false}
+{"text": "送老师买神马好", "intent": "presale.recommend", "human_requested": false}
+{"text": "看看哪款沙发垫好", "intent": "presale.recommend", "human_requested": false}
+{"text": "退货的沙发垫退款进度查下", "intent": "aftersale.track", "human_requested": false}
+{"text": "不要了 帮我退掉呗", "intent": "order.cancel", "human_requested": false}
+{"text": "帮我对比下黑色款和新款", "intent": "presale.compare", "human_requested": false}
+{"text": "什么鬼 这个256G的什么时候有货", "intent": "presale.stock", "human_requested": false}
+{"text": "取消这个订单", "intent": "order.cancel", "human_requested": false}
+{"text": "催一下 香奈儿粉邂逅发货了吗 一直显示待发货", "intent": "logistics.track", "human_requested": false}
+{"text": "我的快递到哪了 另外帮我查下我的订单状态", "intent": "logistics.track", "human_requested": false}
+{"text": "在吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "拯救者Y9000P那笔订单付款成功了没", "intent": "order.query", "human_requested": false}
+{"text": "售后单审核过了吗啊", "intent": "aftersale.track", "human_requested": false}
+{"text": "台灯防水吗", "intent": "presale.attr", "human_requested": false}
+{"text": "香奈儿粉邂逅不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "Redmi 10X仓库有货吗 急用", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone 12的包裹在分拣中心停了四天 必须投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "加湿器买白色款还是黑色款哦", "intent": "presale.compare", "human_requested": false}
+{"text": "什么时候补货 转人工谢谢", "intent": "presale.stock", "human_requested": true}
+{"text": "我的售后单到哪个环节了...", "intent": "aftersale.track", "human_requested": false}
+{"text": "退款进度帮我差下", "intent": "aftersale.track", "human_requested": false}
+{"text": "十月稻田长粒香大米的收货地此改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "日常通勤 求推荐彩妆", "intent": "presale.recommend", "human_requested": false}
+{"text": "我想把充电器换个白色的", "intent": "order.modify", "human_requested": false}
+{"text": "运动鞋神马时候能补上", "intent": "presale.stock", "human_requested": false}
+{"text": "推荐个运动鞋", "intent": "presale.recommend", "human_requested": false}
+{"text": "口红品类券和满减能一起用吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "这个有什么颜色", "intent": "presale.attr", "human_requested": false}
+{"text": "我想取消昨天买的加湿器吧 另外问下另一单什么时候发货", "intent": "order.cancel", "human_requested": false}
+{"text": "TCL 85Q6这个电视类型能说一下吗", "intent": "presale.attr", "human_requested": false}
+{"text": "这个机械键盘还有货吗吧", "intent": "presale.stock", "human_requested": false}
+{"text": "退款的OPPO Find X8审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "在吗在吗 珂曼M01醉蔷薇的规格我想换一下 给我转人工", "intent": "order.modify", "human_requested": true}
+{"text": "想问下索芙特Z03女王红的分类", "intent": "presale.attr", "human_requested": false}
+{"text": "HAWEIAI Book这件和描述不一致 帮我走退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "改订单 东西换成L码", "intent": "order.modify", "human_requested": false}
+{"text": "哎 珂曼M01醉蔷薇的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "TCL 65Q10用了两天就不行了 要求换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "服了 退款的iPhone 16 Pro审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "蓝牙耳机保质期多久", "intent": "presale.attr", "human_requested": false}
+{"text": "小米电视4A 70英寸屏幕尺寸怎么样 直接给我转人工别废话", "intent": "presale.attr", "human_requested": true}
+{"text": "Redmi 10X比vivo S20贵在哪 直接给我转人工别废话", "intent": "presale.compare", "human_requested": true}
+{"text": "金沙河挂面重复下单了 退一个", "intent": "order.cancel", "human_requested": false}
+{"text": "我要取消订单呀", "intent": "order.cancel", "human_requested": false}
+{"text": "小米12S Ultra价格是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "气死我了 有什么便宜好用的连衣裙推荐", "intent": "presale.recommend", "human_requested": false}
+{"text": "你们发货用什么快递", "intent": "out_of_scope", "human_requested": false}
+{"text": "Redmi 10X的像素具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "订单列表里没有我买的香奈儿粉邂逅", "intent": "order.query", "human_requested": false}
+{"text": "iPhone 16 Pro说昨天送 结果今天还没影 我要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "拍错了 帮我把十月稻田长粒香大米取消", "intent": "order.cancel", "human_requested": false}
+{"text": "退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "帮我对比下新款和有线版", "intent": "presale.compare", "human_requested": false}
+{"text": "我拍错型号了 能换华为Mate40 Pro的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "小米电视E65X这个单子取消 我买贵了", "intent": "order.cancel", "human_requested": false}
+{"text": "vivo S20不想要了 取消吧", "intent": "order.cancel", "human_requested": false}
+{"text": "帮我取消这个订单哈", "intent": "order.cancel", "human_requested": false}
+{"text": "人工客服", "intent": "out_of_scope", "human_requested": true}
+{"text": "手机哪款性价比高", "intent": "presale.recommend", "human_requested": false}
+{"text": "订单地址写错了 怎么改呗", "intent": "order.modify", "human_requested": false}
+{"text": "香奈儿5号淡香水还是香奈儿粉邂逅 纠结好几天了", "intent": "presale.compare", "human_requested": false}
+{"text": "快递到上周了 一直停在转运中心", "intent": "logistics.track", "human_requested": false}
+{"text": "我上周买的小米12S Ultra定单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "香奈儿粉邂逅数量拍错了 改成两个", "intent": "order.modify", "human_requested": false}
+{"text": "地址改成公司 明天要送公司", "intent": "order.modify", "human_requested": false}
+{"text": "我前几天买的沙发垫到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "香奈儿5号淡香水什么时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "十月稻田长粒香大米能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "珂曼M01醉蔷薇什么时候能送到 我这几天要出门", "intent": "logistics.track", "human_requested": false}
+{"text": "想换个手机 2000多的 给我转人工", "intent": "presale.recommend", "human_requested": true}
+{"text": "电视哪款性价比高", "intent": "presale.recommend", "human_requested": false}
+{"text": "在吗在吗 这个索芙特Z02少女红的订单帮我撤了", "intent": "order.cancel", "human_requested": false}
+{"text": "真是的 换货的TCL 85Q6什么时候寄出来", "intent": "aftersale.track", "human_requested": false}
+{"text": "TCL 85Q6的电视类型具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "你们公司在哪", "intent": "out_of_scope", "human_requested": false}
+{"text": "不想买了 拯救者Y9000P取消掉", "intent": "order.cancel", "human_requested": false}
+{"text": "Redmi 10X预售什么时候发", "intent": "presale.stock", "human_requested": false}
+{"text": "这个沙发垫现在有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "香奈儿粉邂逅丢件了 快递公司一直不给说法", "intent": "logistics.complaint", "human_requested": false}
+{"text": "快递太慢了我要投宿", "intent": "logistics.complaint", "human_requested": false}
+{"text": "Redmi 10X的像素是多少", "intent": "presale.attr", "human_requested": false}
+{"text": "十月稻田长粒香大米断货多久了 还补不补", "intent": "presale.stock", "human_requested": false}
+{"text": "沙发垫有多大内存", "intent": "presale.attr", "human_requested": false}
+{"text": "有线版和新款区别大吗", "intent": "presale.compare", "human_requested": false}
+{"text": "想入手个连衣裙 推荐下", "intent": "presale.recommend", "human_requested": false}
+{"text": "vivo S20的退款到账要几天 顺便问下换货的什么时候寄", "intent": "aftersale.track", "human_requested": false}
+{"text": "香奈儿粉邂逅的香调具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "TCL 75Q10的观看距离和一个普通款差多少", "intent": "presale.attr", "human_requested": false}
+{"text": "有什么手机壳推荐一下", "intent": "presale.recommend", "human_requested": false}
+{"text": "算了", "intent": "out_of_scope", "human_requested": false}
+{"text": "笔记本帮我推荐个 不玩游戏", "intent": "presale.recommend", "human_requested": false}
+{"text": "我上周买的珂曼M03赤茶订单在哪看", "intent": "order.query", "human_requested": false}
+{"text": "退款到账了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "催一下 MateBook13用了两天就不行了 要求换货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "我要取消订单吧", "intent": "order.cancel", "human_requested": false}
+{"text": "把空气炸锅换成XL码的啊", "intent": "order.modify", "human_requested": false}
+{"text": "拯救者Y9000P外包装全是水 泡坏了 要投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "真是的 拯救者Y9000P和描述不一样 少了个配件", "intent": "aftersale.apply", "human_requested": false}
+{"text": "HAWEIAI Book还有几个 我先拍", "intent": "presale.stock", "human_requested": false}
+{"text": "珂曼M01醉蔷薇跟索芙特Z02少女红差在哪 直接给我转人工别废话", "intent": "presale.compare", "human_requested": true}
+{"text": "显示签收了但我没受到 别跟我说别的了转人工", "intent": "logistics.complaint", "human_requested": true}
+{"text": "有质量问题包退换吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "不想买了 小米12S Ultra取消掉", "intent": "order.cancel", "human_requested": false}
+{"text": "我想把空气炸锅换个XL码的", "intent": "order.modify", "human_requested": false}
+{"text": "闺蜜用 帮忙推荐个彩妆", "intent": "presale.recommend", "human_requested": false}
+{"text": "这个缺货了吗呗", "intent": "presale.stock", "human_requested": false}
+{"text": "帮我取消刚刚那个香奈儿粉邂逅的订单 叫你们客服出来", "intent": "order.cancel", "human_requested": true}
+{"text": "帮我退一下这个风扇呢", "intent": "aftersale.apply", "human_requested": false}
+{"text": "有什么加湿器推荐一下哦", "intent": "presale.recommend", "human_requested": false}
+{"text": "我想把电饭煲换个256G的", "intent": "order.modify", "human_requested": false}
+{"text": "我买的东西发货了吗", "intent": "order.query", "human_requested": false}
+{"text": "不要了 帮我退掉...", "intent": "order.cancel", "human_requested": false}
+{"text": "订单", "intent": "order.query", "human_requested": false}
+{"text": "退款审核要多久 看看进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "物流轨迹半个月没动 我要投诉呗", "intent": "logistics.complaint", "human_requested": false}
+{"text": "屏幕多大的", "intent": "presale.attr", "human_requested": false}
+{"text": "无语 充电器防水等级是多少 别跟我说别的了转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "帮我取消刚刚那个H&U&W轻薄本的订单", "intent": "order.cancel", "human_requested": false}
+{"text": "iPhone 16 Pro的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "Redmi 10X外壳翘起来了 质量问题要退 直接给我转人工别废话", "intent": "aftersale.apply", "human_requested": true}
+{"text": "改一下地址", "intent": "order.modify", "human_requested": false}
+{"text": "麻烦帮我修改收货低址 转人工谢谢", "intent": "order.modify", "human_requested": true}
+{"text": "我要退货", "intent": "aftersale.apply", "human_requested": false}
+{"text": "vivo S20的像素具体什么水平", "intent": "presale.attr", "human_requested": false}
+{"text": "十月稻田长粒香大米这个定单什么状态了", "intent": "order.query", "human_requested": false}
+{"text": "看下我的包裹到哪了呗", "intent": "logistics.track", "human_requested": false}
+{"text": "OPPO Find X8的收货地址改一下 我搬家了", "intent": "order.modify", "human_requested": false}
+{"text": "拯救者Y9000P的包裹压扁了 里面都磕坏了 投诉快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "机械键盘买新款还是有线版", "intent": "presale.compare", "human_requested": false}
+{"text": "这个数据线还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "黑色款和老款参数差多少", "intent": "presale.compare", "human_requested": false}
+{"text": "快第员私自签收了 我根本没收到珂曼M02干玫瑰", "intent": "logistics.complaint", "human_requested": false}
+{"text": "送刚工作的妹妹买什么彩妆好", "intent": "presale.recommend", "human_requested": false}
+{"text": "我想把充电器换个大号的", "intent": "order.modify", "human_requested": false}
+{"text": "珂曼M01醉蔷薇下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "机械键盘防水等级是多少 我要人工", "intent": "presale.attr", "human_requested": true}
+{"text": "刚上新有神马值得买的", "intent": "presale.recommend", "human_requested": false}
+{"text": "华为Mate40 Pro的包裹压扁了 里面都磕坏了 投诉快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "订单列表里没有我买的H&U&W轻薄本", "intent": "order.query", "human_requested": false}
+{"text": "无语 你们几点上班", "intent": "out_of_scope", "human_requested": false}
+{"text": "小米12S Ultra能不能把8+128换成8+256", "intent": "order.modify", "human_requested": false}
+{"text": "和描述不一样 我要退货呢", "intent": "aftersale.apply", "human_requested": false}
+{"text": "Pro版和新款哪个好... 转人工", "intent": "presale.compare", "human_requested": true}
+{"text": "1000以内预算 买加湿器有推荐吗呗", "intent": "presale.recommend", "human_requested": false}
+{"text": "急死了 送刚工作的妹妹买什么彩妆好", "intent": "presale.recommend", "human_requested": false}
+{"text": "索芙特Y01复古红退回去了 钱什么时候到账", "intent": "aftersale.track", "human_requested": false}
+{"text": "我拍错型号了 能换OPPO Find X8的另一款吗", "intent": "aftersale.apply", "human_requested": false}
+{"text": "查下我的售后进度哦", "intent": "aftersale.track", "human_requested": false}
+{"text": "快递丢了怎么办 我要投诉呢", "intent": "logistics.complaint", "human_requested": false}
+{"text": "MateBook13什么时候能送到 我这几天要出门", "intent": "logistics.track", "human_requested": false}
+{"text": "下单的时候地址选错了 改一下 别跟我说别的了转人工", "intent": "order.modify", "human_requested": true}
+{"text": "TCL 85Q6黑色的有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "iPhone 12黑色的有现货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "珂曼M02干玫瑰这个分类能说吗", "intent": "presale.attr", "human_requested": false}
+{"text": "急死了 查一下iPhone 16 Pro到哪了 急用", "intent": "logistics.track", "human_requested": false}
+{"text": "这两款收集壳推荐哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "帮我改下收货低址", "intent": "order.modify", "human_requested": false}
+{"text": "我买的东西发货了吗吧", "intent": "order.query", "human_requested": false}
+{"text": "有没有适合上课用的鼠标 转人工谢谢", "intent": "presale.recommend", "human_requested": true}
+{"text": "保修期从哪天算", "intent": "out_of_scope", "human_requested": false}
+{"text": "小米12S Ultra的处理器是多少 别机器人了 转人工", "intent": "presale.attr", "human_requested": true}
+{"text": "索芙特Z03女王红的售后单号查一下进度", "intent": "aftersale.track", "human_requested": false}
+{"text": "我上周买的十月稻田长粒香大米 物流还有动静吗 人工客服", "intent": "logistics.track", "human_requested": true}
+{"text": "帮我对比下Pro版和老款！！", "intent": "presale.compare", "human_requested": false}
+{"text": "麻烦查下我的订单", "intent": "order.query", "human_requested": false}
+{"text": "索芙特Z03女王红出库了没 等得有点急 转接真人", "intent": "logistics.track", "human_requested": true}
+{"text": "金沙河挂面能不能换个收货电话", "intent": "order.modify", "human_requested": false}
+{"text": "这个是{m}材质的吗", "intent": "presale.attr", "human_requested": false}
+{"text": "显示签收了但我没收到哦", "intent": "logistics.complaint", "human_requested": false}
+{"text": "这两款差在哪 买哪个", "intent": "presale.compare", "human_requested": false}
+{"text": "珂曼M02干玫瑰别发了 我改主意了", "intent": "order.cancel", "human_requested": false}
+{"text": "无语 明天有活动吗 有什么优惠预告", "intent": "out_of_scope", "human_requested": false}
+{"text": "服了 金沙河挂面卖多少", "intent": "presale.attr", "human_requested": false}
+{"text": "这两个珂曼M02干玫瑰和珂曼M03赤茶哪个值得买", "intent": "presale.compare", "human_requested": false}
+{"text": "TCL 85Q6还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "看下订单处理到哪了...", "intent": "order.query", "human_requested": false}
+{"text": "拜托 店里还有这个吗...", "intent": "presale.stock", "human_requested": false}
+{"text": "帮我退一下这个电饭煲 转人工", "intent": "aftersale.apply", "human_requested": true}
+{"text": "发票丢了能重开吗", "intent": "out_of_scope", "human_requested": false}
+{"text": "TCL 65Q10和华为智慧屏V55i-J的屏幕哪个大", "intent": "presale.compare", "human_requested": false}
+{"text": "我前几天买的机械键盘到哪一步了", "intent": "order.query", "human_requested": false}
+{"text": "小米电视E65X下架了 还会上吗", "intent": "presale.stock", "human_requested": false}
+{"text": "物流公司把我的件搞丢了 投诉", "intent": "logistics.complaint", "human_requested": false}
+{"text": "真是绝了 这个手机壳现在有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "退货单怎么样了呗", "intent": "aftersale.track", "human_requested": false}
+{"text": "珂曼M03赤茶外包装全是水 泡坏了 要投诉 转接真人", "intent": "logistics.complaint", "human_requested": true}
+{"text": "香奈儿5号淡香水的包裹压扁了 里面都磕坏了 投诉快递", "intent": "logistics.complaint", "human_requested": false}
+{"text": "想问下Redmi 10X的处理器", "intent": "presale.attr", "human_requested": false}
+{"text": "你们运费怎么算的", "intent": "out_of_scope", "human_requested": false}
+{"text": "现在下单有货吗哈", "intent": "presale.stock", "human_requested": false}
+{"text": "换货运费怎么收", "intent": "out_of_scope", "human_requested": false}
+{"text": "拍错了 帮我把小米电视E65X取消", "intent": "order.cancel", "human_requested": false}
+{"text": "帮我看看订单到哪了啊", "intent": "order.query", "human_requested": false}
+{"text": "转人工处理", "intent": "out_of_scope", "human_requested": true}
+{"text": "订单地址写错了 怎么改", "intent": "order.modify", "human_requested": false}
+{"text": "查订单", "intent": "order.query", "human_requested": false}
+{"text": "iPhone 12什么时候补货", "intent": "presale.stock", "human_requested": false}
+{"text": "催发货 顺便看下我前几天买的东西到哪了", "intent": "logistics.track", "human_requested": false}
+{"text": "珂曼M02干玫瑰的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "快递几天能到 我要人工", "intent": "logistics.track", "human_requested": true}
+{"text": "多拍了一单 取消H&U&W轻薄本 顺便帮我查下还有个单子的状态", "intent": "order.cancel", "human_requested": false}
+{"text": "这个洗面奶还有货吗 我要人工", "intent": "presale.stock", "human_requested": true}
+{"text": "怎么开发票", "intent": "out_of_scope", "human_requested": false}
+{"text": "我的退货你们收到没 处理到哪了吧", "intent": "aftersale.track", "human_requested": false}
+{"text": "MateBook13还有货吗", "intent": "presale.stock", "human_requested": false}
+{"text": "拜托 这个用着过敏 要求退货退款", "intent": "aftersale.apply", "human_requested": false}
+{"text": "在吗在吗 退款的H&U&W轻薄本审核通过了吗", "intent": "aftersale.track", "human_requested": false}
+{"text": "MateBook13的规格我想换一下", "intent": "order.modify", "human_requested": false}
+{"text": "显示签收了但我没收到呀", "intent": "logistics.complaint", "human_requested": false}
+{"text": "。", "intent": "out_of_scope", "human_requested": false}
+{"text": "急死了 华为Mate40 Pro还没发货 直接取消", "intent": "order.cancel", "human_requested": false}
+{"text": "这个缺货了吗呀", "intent": "presale.stock", "human_requested": false}

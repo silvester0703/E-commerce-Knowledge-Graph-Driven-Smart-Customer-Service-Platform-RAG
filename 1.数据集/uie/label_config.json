@@ -1,0 +1,234 @@
+[
+  {
+    "id": 1,
+    "text": "品类",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#FF6B6B",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 2,
+    "text": "品牌",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#4ECDC4",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 3,
+    "text": "商品",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#556270",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 4,
+    "text": "尺码",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#C06C84",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 5,
+    "text": "观看距离",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#6A5ACD",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 6,
+    "text": "分辨率",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#FF8C00",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 7,
+    "text": "屏幕尺寸",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#2E8B57",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 8,
+    "text": "电视类型",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#DAA520",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 9,
+    "text": "版本",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#4682B4",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 10,
+    "text": "颜色",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#D2691E",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 11,
+    "text": "机身内存",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#5F9EA0",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 12,
+    "text": "运行内存",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#FF6347",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 13,
+    "text": "处理器或内存",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#6B8E23",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 14,
+    "text": "内存",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#9932CC",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 15,
+    "text": "硬盘",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#E9967A",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 16,
+    "text": "显卡",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#8FBC8F",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 17,
+    "text": "处理器",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#483D8B",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 18,
+    "text": "类别",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#2F4F4F",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 19,
+    "text": "分类",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#CD5C5C",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 20,
+    "text": "是否有机",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#20B2AA",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 21,
+    "text": "粮食调味",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#778899",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 22,
+    "text": "面部护肤",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#B0C4DE",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 23,
+    "text": "香水彩妆",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#FFA07A",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 24,
+    "text": "功效",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#98FB98",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 25,
+    "text": "香调",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#DDA0DD",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 496,
+    "text": "电池容量",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#FB9E00",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 497,
+    "text": "摄像头像素",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#68CCCA",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 498,
+    "text": "散热方式",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#AB149E",
+    "textColor": "#ffffff"
+  },
+  {
+    "id": 499,
+    "text": "解锁方式",
+    "prefixKey": null,
+    "suffixKey": null,
+    "backgroundColor": "#73D8FF",
+    "textColor": "#ffffff"
+  }
+]
