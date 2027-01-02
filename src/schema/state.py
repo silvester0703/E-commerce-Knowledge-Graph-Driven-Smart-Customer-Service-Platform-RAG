@@ -16,7 +16,7 @@ class GraphState(TypedDict,total=False):
     corrected_text: str  # 纠错后的文本
 
     # ==================== 实体抽取 ====================
-    entity: List  # 实体列表
+    entity: dict  # 实体列表
 
     # ==================== 意图分类 ====================
     predicted_intent: str  # 意图
@@ -30,7 +30,7 @@ GRAPH_DEFAULT_STATE: GraphState = {
     "session_id": "",
     "question": "",
     "corrected_text": "",
-    "entity": [],
+    "entity": {},
     "predicted_intent": "",
     "label_id": -1,
     "confidence": 1.0,

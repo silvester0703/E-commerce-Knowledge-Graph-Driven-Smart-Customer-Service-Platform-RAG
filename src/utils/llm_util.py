@@ -8,7 +8,7 @@ from langchain_openai import ChatOpenAI
 PROJECT_PATH = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_PATH))
 
-from utils.logging_util import setup_logging
+from src.utils.logging_util import setup_logging
 
 load_dotenv()
 setup_logging()
